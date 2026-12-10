@@ -1,0 +1,14 @@
+OmniHand Open Documentation
+Copyright 2026 maxwelllls and contributors
+
+The original documentation and code examples in this repository are
+licensed under the Apache License, Version 2.0.
+
+This is an independent, unofficial project documenting development for
+OmniHand 2025 hardware. Product names identify the systems discussed and
+remain the property of their respective owners.
+
+Vendor firmware, SDKs, runtime libraries, robot models, and other external
+materials referenced by the documentation retain their own copyright
+notices and license terms. They are not included in this documentation
+release.
