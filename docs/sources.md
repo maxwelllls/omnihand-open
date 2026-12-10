@@ -35,6 +35,10 @@
 
 文档使用核对后的参数和摘要。离线计算与历史实机报告的范围分别列在[验证记录](validation.md)。原始抓包和实验报告尚未在本仓库提供下载。
 
+## 补充硬件资料
+
+2026-12-10，项目维护者 Maxwell Liu 提供了[控制板接口示意图](assets/omnihand-controller-interfaces.png)，并确认上方“烧录口”为三针 SWD：以图示元件面视角，从右往左为 `1/SWDIO`、`2/SWCLK`、`3/GND`。该定义已收录到[硬件接口文档](hardware.md#swd-调试线)。这次补充记录了维护者提供的针脚定义，未新增板卡电压测量或实机烧录验证。
+
 ## 官方资料入口
 
 - [智元 OmniHand 产品手册、工具与固件](https://www.agibot.com.cn/support/materials/omnihand-omnipicker/omnihand)

@@ -40,7 +40,7 @@ arm-none-eabi-objcopy -O binary Debug/omnihand.elf Debug/omnihand.bin
 
 ## SWD 烧录自制固件
 
-1. 按板卡版本确认目标焊盘，将调试器的 `SWDIO`、`SWCLK`、地线和适用的目标参考电压接到板上，再给目标板正常供电。用探针确认目标电压和 MCU 型号。[SWD 信号表](hardware.md#swd-调试线)
+1. 按[硬件接线图](hardware.md#swd-调试线)核对板卡与观察方向。图示上方三针烧录口从右往左为 `1/SWDIO`、`2/SWCLK`、`3/GND`，分别接调试器同名信号。该接口不提供供电或 `VTref`；目标板正常供电，探针需要参考电压时另接已确认的逻辑电压参考点。用探针确认目标电压和 MCU 型号。
 2. 在 STM32CubeIDE 打开 `omnihand` 工程并构建应用。现有工程的应用产物是 `Debug/omnihand.elf`，应用链接布局由 `STM32G474CETX_FLASH.ld` 定义。若使用 `.hex`，从同一个应用构建生成带地址的产物。[STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
 3. 选择 J-Link 的 SWD 调试配置，或在 STM32CubeProgrammer 中选择受支持的探针及 SWD 接口。按应用镜像的地址烧录，并确认校验成功。直接烧录 `Debug/omnihand.bin` 时，应用起始地址填写 `0x08011000`。擦除和写入范围限定为所选镜像的应用区，以保留已有引导程序和设备配置。[STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)
 4. 首次安装或修复引导程序时，从 `firmware/Bootloader/` 构建或选用配套发布镜像，将 Bootloader 写入 `0x08000000` 并校验。若 OTA 状态页为空白，设备会保持升级模式，即使已经用 SWD 写入 App 也不会自动跳转。此时通过 USB CDC 或 RS485 连接 ToolBox，完成一次应用 OTA，让提交过程写入正常启动状态，再重启并查询应用。日常更新应用时沿用已经验证配套的引导程序及状态页。

@@ -53,16 +53,19 @@ The ROS 2 driver connects to `ros2_control` through nonblocking SocketCAN. It su
 
 ### Debug Interface
 
-The controller uses an **STM32G474CET6**. Custom firmware is programmed and debugged over SWD. The project configuration identifies these signals:
+The controller uses an **STM32G474CET6**. Custom firmware is programmed and debugged over SWD. The three-pin connector at the top of the following board illustration, labeled “烧录口” (programming port), is the SWD interface.
 
-| Signal | Target connection |
-| --- | --- |
-| SWDIO | Board signal connected to MCU `PA13`. |
-| SWCLK | Board signal connected to MCU `PA14`. |
-| GND | Target signal ground. |
-| VTref / Vtarget | Target logic-voltage reference compatible with the debug probe. |
+![OmniHand controller interfaces, with the three-pin SWD programming port at the top](docs/assets/omnihand-controller-interfaces.png)
 
-The MCU signal mapping is documented; the physical pad arrangement and reference voltage must still be checked on the actual board. USB, RS485, CAN-FD, servo and tactile pin mappings are collected in the [hardware and wiring guide](docs/hardware.md).
+**Using the component-side view shown above, number the pins from right to left: 1, 2, 3.**
+
+| Pin | Position in the illustration | Signal | Target connection |
+| --- | --- | --- | --- |
+| 1 | Rightmost | **SWDIO** | MCU `PA13`. |
+| 2 | Center | **SWCLK** | MCU `PA14`. |
+| 3 | Leftmost | **GND** | Target signal ground. |
+
+This three-pin port does not provide power or `VTref`. Power the target normally. If the probe requires `VTref / Vtarget`, connect it separately to a verified target logic-voltage reference; its location and voltage still need to be checked on the actual board. USB, RS485, CAN-FD, servo and tactile mappings are collected in the [hardware and wiring guide](docs/hardware.md).
 
 ### Flashing Procedure
 
@@ -124,7 +127,7 @@ Release preparation included source-provenance checks, offline validation of ser
 
 Later experiment records cover small unloaded damping/compensation tests on a left hand with V1.0.11, and update/read-only feedback tests with V1.0.13. Those records document later development and must be used with their corresponding versions. This release retains V1.0.8 as its traceable source baseline.
 
-The application and bootloader were built independently, and the resulting images were checked. Remaining work includes a board-pad wiring diagram, a full Linux/ROS 2 build, and hardware retesting of bootloader installation, full joint travel, contact behavior and the complete glove-to-hand control loop. Physical joint-torque calibration from current/PWM requires separate experiments. See [validation records and retest procedures](docs/validation.md).
+The application and bootloader were built independently, and the resulting images were checked. The three-pin SWD mapping for the illustrated board is now documented. Remaining work includes board-revision details, voltage-reference and physical measurement records, a full Linux/ROS 2 build, and hardware retesting of bootloader installation, full joint travel, contact behavior and the complete glove-to-hand control loop. Physical joint-torque calibration from current/PWM requires separate experiments. See [validation records and retest procedures](docs/validation.md).
 
 ## Documentation
 
