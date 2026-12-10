@@ -4,8 +4,8 @@
   <name>omnihand_driver_ros2</name>
   <version>0.1.0</version>
   <description>ROS 2 control hardware interface for Agibot OmniHand 2025 over CAN-FD.</description>
-  <!-- Packaging change: use the public GitHub noreply address. -->
-  <maintainer email="51860539+maxwelllls@users.noreply.github.com">maxwelllls</maintainer>
+  <!-- Packaging change: use the public maintainer name and GitHub noreply address. -->
+  <maintainer email="51860539+maxwelllls@users.noreply.github.com">Maxwell Liu</maintainer>
   <license>Apache-2.0</license>
   <license>MulanPSL-2.0</license>
 

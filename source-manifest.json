@@ -1753,9 +1753,9 @@
     "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
     "source_blob": "3eeff78d051f459c934261ef9939853784ff1e57",
     "source_sha256": "f9d77d395ac32fbc4ae8a6d8a4b7013a8a34bcbc4af8180cdce91d620bc86397",
-    "packaged_sha256": "29ae35d081ba9ce1e16eb44565cb934e511fca294eaa676c680f6e5837630a14",
+    "packaged_sha256": "7d212b67c0ef940e236b2977690e7df85994f6fd5a1fa5fbc0c25f2598b717e7",
     "modified": true,
-    "packaging_change": "Use public GitHub noreply maintainer address."
+    "packaging_change": "Use the public maintainer name Maxwell Liu and GitHub noreply address."
   },
   {
     "path": "ros2/omnihand_driver_ros2/src/omnihand_canfd_hardware.cpp",
