@@ -1,0 +1,6 @@
+r
+h
+loadbin Debug\omnihand.bin, 0x08011000
+r
+g
+q

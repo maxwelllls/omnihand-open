@@ -2,7 +2,7 @@
 
 [文档目录](README.md) · [通信协议](protocol.md) · [验证状态](validation.md)
 
-本页对应已核对的 `omnihand_driver_ros2` 力控开发版本，提交 `7f41beb`。驱动通过非阻塞 SocketCAN 接入 `ros2_control`，运动学使用历史官方 SDK。当前仓库发布接入文档，驱动和 SDK 源码尚未随包提供。
+本页对应已核对的 `omnihand_driver_ros2` 力控开发版本，提交 `7f41beb`。驱动通过非阻塞 SocketCAN 接入 `ros2_control`，运动学使用历史官方 SDK。驱动源码位于 `ros2/omnihand_driver_ros2/`，所需 SDK 运动学子集和许可证已随包固定。
 
 ## 构建依赖
 
@@ -11,7 +11,7 @@
 在 ROS 2 工作区放置驱动源码，并确保下列文件与配套头文件存在。
 
 ```text
-src/omnihand_driver_ros2/
+ros2/omnihand_driver_ros2/
 ├── CMakeLists.txt
 ├── package.xml
 ├── examples/
@@ -21,9 +21,9 @@ src/omnihand_driver_ros2/
     └── src/kinematics_solver/kinematics_solver.cc
 ```
 
-该驱动直接编译 SDK 的运动学源码。当前核对的历史工程缺少可直接复原依赖的完整子模块配置，取得驱动后需确认 SDK 内容已按上述位置补齐。上游 SDK 的新版结构和 API 可能不同，依赖迁移应单独验证。[官方 SDK](https://github.com/AgibotTech/agilink_omnihand_sdk)
+该驱动直接编译 SDK 的运动学源码。历史工程缺少完整子模块配置，本次发布已直接包含固定提交的两个运动学源文件和许可证，无需执行子模块初始化。上游 SDK 的新版结构和 API 可能不同，依赖迁移应单独验证。[官方 SDK](https://github.com/AgibotTech/agilink_omnihand_sdk)
 
-加载所用 ROS 2 环境后，从工作区根目录构建。
+加载所用 ROS 2 环境后，从仓库的 `ros2/` 目录构建。
 
 ```bash
 colcon build --packages-select omnihand_driver_ros2

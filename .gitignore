@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.metadata/
+firmware/Debug/
+firmware/Release/
+firmware/build/
+firmware/Bootloader/Debug/
+firmware/Bootloader/build/
+ros2/build/
+ros2/install/
+ros2/log/
+tools/omnihand-toolbox/zlgcan.py
+tools/omnihand-toolbox/zlgcan.dll
+tools/omnihand-toolbox/kerneldlls/
+tools/omnihand-toolbox/debug_data/
+*.log

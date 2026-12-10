@@ -1,0 +1,12 @@
+License scope for this firmware tree
+
+Original OmniHand controller and bootloader code is licensed under the
+Apache License, Version 2.0. See ../LICENSE.
+
+Third-party and generated files retain the copyright notices and license
+terms in their headers and component directories. ST-generated code and
+STM32 USB device components retain the applicable ST package terms and
+SLA0044; these components are not relicensed under Apache-2.0.
+
+See ../THIRD_PARTY_NOTICES.md and ../licenses/ for the component mapping
+and complete third-party notices distributed with this source and firmware.

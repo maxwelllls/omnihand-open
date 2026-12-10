@@ -66,8 +66,8 @@ ROS 2 驱动通过非阻塞 SocketCAN 接入 `ros2_control`，支持位置与出
 
 1. 固定机械手、停止上层控制并使执行器失能，保存现有版本和校准参数。按已核对的板端接线连接调试器，确认目标供电和 MCU 型号。
 2. 在 STM32CubeIDE 导入固件工程，构建 `Debug` 配置，得到应用 `Debug/omnihand.elf`。需要 OTA 镜像时，从同一构建生成 `Debug/omnihand.bin`。
-3. 使用工程中的 J-Link 调试配置，或在 STM32CubeProgrammer 中选择匹配的探针及 SWD 接口，烧录应用并执行校验。**本项目应用的起始地址为 `0x08011000`**。ELF/HEX 自带地址，直接写入应用 BIN 时需填写该地址。
-4. 对于首次安装自制 Bootloader 的板卡，先构建 `Bootloader/` 工程，将其产物写入 **`0x08000000`**，再写入配套应用。已有可用且匹配的 Bootloader 时，日常更新只写应用区。
+3. 配置 J-Link 的 SWD 调试连接，或在 STM32CubeProgrammer 中选择匹配的探针及 SWD 接口，烧录应用并执行校验。**本项目应用的起始地址为 `0x08011000`**。ELF/HEX 自带地址，直接写入应用 BIN 时需填写该地址。
+4. 首次安装时，将配套 Bootloader 写入 **`0x08000000`**。空白 OTA 状态页会使它停留在升级模式，随后通过配套 ToolBox 完成一次应用 OTA，由提交过程初始化正常启动状态。已有可用且匹配的 Bootloader 时，日常 SWD 更新只写应用区。
 5. 复位设备，连接 ToolBox，核对实际版本、失能状态和 10 轴反馈。随后从有限幅的小范围单轴动作开始联调。
 
 应用、Bootloader、OTA 暂存区和配置区各有固定范围，烧录范围应与所选产物对应。完整布局、构建方式和更新后检查见下文。[固件烧录与 OTA](docs/firmware-update.md) · [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)
@@ -78,7 +78,7 @@ ROS 2 驱动通过非阻塞 SocketCAN 接入 `ros2_control`，支持位置与出
 
 1. 停止控制程序，确认机械手失能，通过串口连接自制 ToolBox，并读取当前版本。
 2. 在 `Calibration / Output Max` 区点击 `OTA`，选择目标版本的 **应用 `.bin`**。自行构建时使用 `Debug/omnihand.bin`。
-3. 核对所选文件。V1.0.8 工具可能预填历史原厂镜像的文件名，升级自制固件时应手动选择本次构建的应用镜像。
+3. 核对所选文件。本仓库 ToolBox 已取消历史原厂镜像的自动选择。发布包中的应用镜像为 `artifacts/v1.0.8/app/omnihand_app.bin`。
 4. 保持供电和通信，等待工具报告传输、校验、提交和重启完成。
 5. 重新连接设备，读回固件版本、使能状态与关节反馈，并核对校准参数。
 
@@ -86,26 +86,26 @@ ROS 2 驱动通过非阻塞 SocketCAN 接入 `ros2_control`，支持位置与出
 
 ## 开发环境
 
-本文采用的源码基线为自制固件 **V1.0.8**，对应提交 `5f12bf0`。**当前仓库发布逆向记录和开发文档，固件、ToolBox、ROS 2 驱动源码及可烧录镜像仍在整理。** 以下构建和运行入口对应原有源码工程，需取得相应源码后使用。[版本与资料来源](docs/sources.md)
+本文采用的源码基线为自制固件 **V1.0.8**，对应提交 `5f12bf0`。**仓库现已包含 MCU 应用、Bootloader、ToolBox、ROS 2 驱动源码和配套镜像。** App 已从源码重建，并与历史 V1.0.8 BIN 逐字节一致。Bootloader 已编译，尚未完成本次实机验证。[源码构建](docs/build-and-artifacts.md) · [镜像与校验清单](artifacts/README.md) · [版本与资料来源](docs/sources.md)
 
 | 组件 | 环境与入口 |
 | --- | --- |
-| MCU 应用 | STM32CubeIDE 1.12.x、配套 GNU Arm 工具链、STM32Cube FW_G4 V1.5.2。导入固件根目录的 `omnihand` 工程。 |
-| 自制 Bootloader | 导入 `Bootloader/` 的 `omnihand_bootloader` 工程。它引用父目录中的 HAL、CMSIS 和 USB 文件，需保留固件工程目录关系。 |
+| MCU 应用 | STM32CubeIDE 1.12.x、配套 GNU Arm 工具链、STM32Cube FW_G4 V1.5.2。导入 `firmware/` 中的 `omnihand` 工程，或运行 `python scripts/build_firmware.py`。 |
+| 自制 Bootloader | 导入 `firmware/Bootloader/` 的 `omnihand_bootloader` 工程。它引用父目录中的 HAL、CMSIS 和 USB 文件，需保留固件工程目录关系。 |
 | Python ToolBox | 本地整理使用 Python 3.11，运行界面需带 Tkinter，串口依赖 `pyserial`。USB-CANFD 功能另需匹配适配器的 ZLG 驱动与运行库。 |
 | ROS 2 驱动 | Linux、SocketCAN、`ros2_control`、C++17 和对应版本的 SDK 运动学源码。 |
 
-在固件源码根目录启动 ToolBox。
+在仓库根目录启动 ToolBox。
 
 ```bash
-cd Other/Omnihand-ToolBox
+cd tools/omnihand-toolbox
 python -m pip install -r requirements.txt
 python omnihand_toolbox.py
 ```
 
 同目录下运行 `python omnihand_debug_tool.py` 可启动调试示波器。
 
-ROS 2 驱动使用历史 SDK 提交 `bcbccf446a79e82728e798e36eaa05c2f6911fae`。先确认驱动目录中存在 `Omnihand-2025-SDK/src/kinematics_solver/kinematics_solver.cc` 及配套头文件，再从已加载 ROS 2 环境的工作区根目录构建。
+ROS 2 驱动使用历史 SDK 提交 `bcbccf446a79e82728e798e36eaa05c2f6911fae`。所需运动学源码和许可证已随驱动放入 `Omnihand-2025-SDK/`。加载 ROS 2 环境后，从仓库的 `ros2/` 目录构建。
 
 ```bash
 colcon build --packages-select omnihand_driver_ros2
@@ -120,7 +120,7 @@ source install/setup.bash
 
 后续实验记录包含 V1.0.11 的左手空载小幅阻尼和补偿测试，以及 V1.0.13 的升级与只读反馈测试。这些记录用于说明后续开发进展，相应改动需与各自版本配套。首版文档继续以可追溯的 V1.0.8 源码为基线。
 
-接下来的发布工作包括补齐板端接线图、固定构建依赖、在干净环境复编译，并开展全行程、接触和完整手套闭环复测。电流/PWM 到物理关节力矩的标定也需要独立实验。[验证记录与复测方法](docs/validation.md)
+本次源码整理已完成 App 与 Bootloader 的独立编译及镜像核对。后续需补齐板端接线图，完成 Linux/ROS 2 构建，以及 Bootloader 安装、全行程、接触和完整手套闭环复测。电流/PWM 到物理关节力矩的标定也需要独立实验。[验证记录与复测方法](docs/validation.md)
 
 ## 文档导航
 
@@ -128,6 +128,7 @@ source install/setup.bash
 
 | 文档 | 内容 |
 | --- | --- |
+| [源码与镜像](docs/build-and-artifacts.md) | 仓库布局、构建命令、版本对应、镜像校验。 |
 | [硬件接口](docs/hardware.md) | MCU 信号、SWD 接线、外部通信与内部总线。 |
 | [固件烧录与 OTA](docs/firmware-update.md) | Flash 布局、镜像选择、SWD 下载、OTA 与恢复。 |
 | [通信协议](docs/protocol.md) | 帧格式、CRC、命令、反馈量纲、触觉记录和离线示例。 |
@@ -140,6 +141,6 @@ source install/setup.bash
 
 ## 许可证与致谢
 
-本仓库原创文档和文中示例采用 **Apache-2.0**，完整条款见 [LICENSE](LICENSE)，署名信息见 [NOTICE](NOTICE)。文档引用的第三方代码、厂商固件、运行库和模型保留各自的版权与许可。所核对的历史智元 SDK 版本采用 Mulan PSL v2，这些外部材料未随本次文档发布打包。[资料与许可范围](docs/sources.md#发布范围与第三方资料)
+本仓库原创代码、脚本和文档采用 **Apache-2.0**，完整条款见 [LICENSE](LICENSE)，署名信息见 [NOTICE](NOTICE)。文档引用的第三方代码、厂商固件、运行库和模型保留各自的版权与许可。随附 SDK 运动学子集采用 Mulan PSL v2，ST、CMSIS、FreeRTOS 等组件保留原许可。部分 ST 组件适用带硬件限制的 ST 条款。[第三方组件与许可](THIRD_PARTY_NOTICES.md)[资料与许可范围](docs/sources.md#发布范围与第三方资料)
 
 感谢智元提供的硬件资料、SDK 和机器人模型，以及 ST、FreeRTOS 和 ROS 社区提供的开发基础。

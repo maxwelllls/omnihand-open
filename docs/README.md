@@ -6,6 +6,7 @@
 
 | 你要做的事 | 阅读入口 |
 | --- | --- |
+| 获取源码、构建配套应用与选择镜像 | [源码构建与镜像](build-and-artifacts.md) |
 | 识别 MCU、SWD 与各条总线 | [硬件接口与接线](hardware.md) |
 | 构建镜像、首次烧录或在线更新 | [固件烧录与 OTA](firmware-update.md) |
 | 使用调试界面检查设备和控制单轴 | [ToolBox 使用](toolbox.md) |
@@ -18,7 +19,7 @@
 ## 阅读约定
 
 - 未特别说明的固件和 ToolBox 行为，以 **V1.0.8 / `5f12bf0`** 为基线。V1.0.11、V1.0.13 的实验结果单独标注。
-- 当前发布内容为文档及文中示例。`Core/`、`Bootloader/`、`Other/Omnihand-ToolBox/`、ROS 2 驱动路径指原有源码工程，尚未包含在本仓库中。
+- 源码按 `firmware/`、`tools/omnihand-toolbox/` 和 `ros2/` 整理，镜像位于 `artifacts/`。原始路径与公开路径的逐文件对应见根目录 `source-manifest.json`。
 - 文中的电流、PWM、逻辑位置和物理关节力矩分别标明单位。转换成实际力矩需要额外标定。
 - MCU 引脚对应关系已经与工程核对。板端焊盘排列、参考电压和外部线束需依据具体板卡确认。
 

@@ -1,0 +1,10 @@
+<library path="omnihand_driver_ros2">
+  <class
+    name="omnihand_driver_ros2/OmniHandCanfdHardware"
+    type="omnihand_driver_ros2::OmniHandCanfdHardware"
+    base_class_type="hardware_interface::SystemInterface">
+    <description>
+      ros2_control hardware interface for Agibot OmniHand 2025 over CAN-FD.
+    </description>
+  </class>
+</library>

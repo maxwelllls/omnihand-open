@@ -2,14 +2,14 @@
 
 [文档目录](README.md) · [通信协议](protocol.md) · [OTA 更新](firmware-update.md)
 
-本文对应 V1.0.8 配套的 Python ToolBox。当前仓库提供操作文档，下面的脚本入口需在相应固件源码工程中运行。
+本文对应 V1.0.8 配套的 Python ToolBox。源码位于仓库 `tools/omnihand-toolbox/`，已保留串口、Scope、CAN 适配和单舵机维护入口。
 
 ## 安装与启动
 
-使用带 Tkinter 的 Python 环境。资料整理采用 Python 3.11，串口依赖由工程中的 `requirements.txt` 安装。从固件源码根目录运行。
+使用带 Tkinter 的 Python 环境。资料整理采用 Python 3.11，串口依赖由工程中的 `requirements.txt` 安装。从仓库根目录运行。
 
 ```bash
-cd Other/Omnihand-ToolBox
+cd tools/omnihand-toolbox
 python -m pip install -r requirements.txt
 python omnihand_toolbox.py
 ```
@@ -20,7 +20,7 @@ python omnihand_toolbox.py
 | `omnihand_debug_tool.py` | Debug Scope，使用 USB CDC 或 RS485，观察目标、反馈、速度和诊断量。 |
 | `servo_passthrough_tool.py` | 独立单舵机寄存器维护工具，支持串口与 ZLG USB-CANFD。 |
 
-ZLG 适配层的基线设备是 `USBCANFD-100-mini`。需安装对应驱动，并提供匹配 Python 位数的官方运行库和完整依赖目录。运行库按供应商许可获取，本次文档发布未打包 DLL。
+ZLG 适配层的基线设备是 `USBCANFD-100-mini`。需安装对应驱动，并提供匹配 Python 位数的官方运行库和完整依赖目录。运行库按供应商许可获取，本次发布未打包 ZLG Python 绑定与 DLL，可通过 `ZLGCAN_SDK_DIR` 指定外部完整 SDK 目录。
 
 ## 连接与只读检查
 

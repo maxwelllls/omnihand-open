@@ -2,7 +2,7 @@
 
 [文档目录](README.md) · [硬件接线](hardware.md)
 
-本文的构建路径对应 V1.0.8 原有源码工程。当前仓库发布文档，源码及镜像尚未随包提供。[版本与资料来源](sources.md)
+本文对应 V1.0.8 源码。应用和 Bootloader 工程位于 `firmware/`，发布镜像位于 `artifacts/v1.0.8/`。[构建与镜像清单](build-and-artifacts.md)[版本与资料来源](sources.md)
 
 调试自制应用时用 SWD。已安装匹配引导程序的设备可用 OTA 更新应用。开始前确认板卡版本、当前固件及要写入的镜像，保存已有校准参数，停止 ROS 2 或 ToolBox 的控制输出并让执行器保持失能。将手固定在台架上。
 
@@ -28,7 +28,7 @@ ELF/HEX 包含装载地址。应用 BIN 的首字节对应 `0x08011000`，通过
 
 ## 构建应用与 Bootloader
 
-在 STM32CubeIDE 中通过 `File → Import → Existing Projects into Workspace` 导入固件根目录，构建 `omnihand` 的 Debug 配置，得到 `Debug/omnihand.elf`。使用同一工具链的 `objcopy`，从固件根目录生成 OTA 所需的应用 BIN。
+在 STM32CubeIDE 中通过 `File → Import → Existing Projects into Workspace` 导入 `firmware/` 目录，构建 `omnihand` 的 Debug 配置，得到 `Debug/omnihand.elf`。使用同一工具链的 `objcopy`，从固件根目录生成 OTA 所需的应用 BIN。
 
 ```bash
 arm-none-eabi-objcopy -O binary Debug/omnihand.elf Debug/omnihand.bin
@@ -43,13 +43,13 @@ arm-none-eabi-objcopy -O binary Debug/omnihand.elf Debug/omnihand.bin
 1. 按板卡版本确认目标焊盘，将调试器的 `SWDIO`、`SWCLK`、地线和适用的目标参考电压接到板上，再给目标板正常供电。用探针确认目标电压和 MCU 型号。[SWD 信号表](hardware.md#swd-调试线)
 2. 在 STM32CubeIDE 打开 `omnihand` 工程并构建应用。现有工程的应用产物是 `Debug/omnihand.elf`，应用链接布局由 `STM32G474CETX_FLASH.ld` 定义。若使用 `.hex`，从同一个应用构建生成带地址的产物。[STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
 3. 选择 J-Link 的 SWD 调试配置，或在 STM32CubeProgrammer 中选择受支持的探针及 SWD 接口。按应用镜像的地址烧录，并确认校验成功。直接烧录 `Debug/omnihand.bin` 时，应用起始地址填写 `0x08011000`。擦除和写入范围限定为所选镜像的应用区，以保留已有引导程序和设备配置。[STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)
-4. 空白开发板首次装机或引导程序需要修复时，从 `Bootloader/` 的自制工程取得与应用匹配的引导程序构建，先写入以 `0x08000000` 为起点的 Bootloader，再写入以 `0x08011000` 为起点的 App，并分别校验。然后重启确认引导程序能启动应用。日常更新应用时沿用已经验证配套的引导程序。
+4. 首次安装或修复引导程序时，从 `firmware/Bootloader/` 构建或选用配套发布镜像，将 Bootloader 写入 `0x08000000` 并校验。若 OTA 状态页为空白，设备会保持升级模式，即使已经用 SWD 写入 App 也不会自动跳转。此时通过 USB CDC 或 RS485 连接 ToolBox，完成一次应用 OTA，让提交过程写入正常启动状态，再重启并查询应用。日常更新应用时沿用已经验证配套的引导程序及状态页。
 5. 复位并连接上位机，读回实际固件版本、使能状态和 10 轴位置。将编程工具的校验结果和设备回读结果一起记录。
 
 ## 自制固件 OTA
 
-1. 确认设备当前引导程序、应用镜像和硬件版本相互匹配，准备该构建发布的应用 `.bin`。通过 USB 虚拟串口或 RS485 连接自制 ToolBox，确认设备在线且执行器失能。
-2. 在 `Calibration / Output Max` 区点击 `OTA`，在文件选择窗口选择应用 `.bin`。V1.0.8 工具会尝试预填一份历史原厂镜像的文件名，更新自制固件时应手动选择目标应用，如本次构建的 `Debug/omnihand.bin`。此入口使用串口传输，使用 USB-CANFD 的设备需切换到上述串口连接后再操作。
+1. 确认设备当前引导程序、应用镜像和硬件版本相互匹配，准备该构建发布的应用 `.bin`。通过 USB 虚拟串口或 RS485 连接自制 ToolBox，确认设备在线且执行器失能。首次安装停留在 Bootloader 时，普通应用查询可能无回复，可直接使用配套 OTA 入口传入应用镜像。
+2. 在 `Calibration / Output Max` 区点击 `OTA`，在文件选择窗口选择应用 `.bin`。公开版 ToolBox 已取消自动预填原厂镜像，请明确选择本次构建的 App BIN，或发布包中的 `artifacts/v1.0.8/app/omnihand_app.bin`。此入口使用串口传输，使用 USB-CANFD 的设备需切换到上述串口连接后再操作。
 3. 在 ToolBox 界面观察进度。保持设备供电和连接，等待文件传输、校验、提交及重启结束。重启后重新连接并确认运行版本、使能状态和只读反馈。
 4. 重新核对校准参数和限位，再恢复正常控制。若工具报告失败，按下面的步骤确认设备状态。
 

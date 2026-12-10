@@ -1,0 +1,30 @@
+{
+  "target": "bootloader",
+  "source_baseline": "5f12bf0004265eac5e9cff883afeeed485658744",
+  "compiler": "arm-none-eabi-gcc.exe (GNU Tools for STM32 10.3-2021.10.20211105-1100) 10.3.1 20210824 (release)",
+  "source_date_epoch": "1789088702",
+  "optimization": "-Og",
+  "float_abi": "soft",
+  "flash_base": "0x8000000",
+  "flash_limit_bytes": 67584,
+  "initial_sp": "0x20020000",
+  "reset_vector": "0x800126d",
+  "hardware_tested": false,
+  "artifacts": [
+    {
+      "file": "omnihand_bootloader.elf",
+      "size": 1762280,
+      "sha256": "4f87f7c91e20a1bad722b19daa7f12a6249d1a20917581ee97265776edb38aae"
+    },
+    {
+      "file": "omnihand_bootloader.bin",
+      "size": 26468,
+      "sha256": "e38738f0a7a0f25248092421b958cae15dbf298013065465473a4371abae5d27"
+    },
+    {
+      "file": "omnihand_bootloader.hex",
+      "size": 74541,
+      "sha256": "419ca89c1a94a9a4dbdbbbdb68681582fd2f61775c5eb45acf7973e9e4b62dca"
+    }
+  ]
+}

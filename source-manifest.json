@@ -1,0 +1,1823 @@
+[
+  {
+    "path": "firmware/.cproject",
+    "source_path": ".cproject",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "7847a6632603f34c9e59dcfa940bd4b656d5cee3",
+    "source_sha256": "4d187ea14418dc5c0a8d20256c985da6f6756768b9f1e673aea04de533e7392c",
+    "packaged_sha256": "4d187ea14418dc5c0a8d20256c985da6f6756768b9f1e673aea04de533e7392c",
+    "modified": false
+  },
+  {
+    "path": "firmware/.project",
+    "source_path": ".project",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "12e4ea7120ce99f89b65c858c0340add6bf9fb04",
+    "source_sha256": "7d5fb4425e9141903058c406aa6be1c9862a20bd24dac322cbdbe4b86215d849",
+    "packaged_sha256": "7d5fb4425e9141903058c406aa6be1c9862a20bd24dac322cbdbe4b86215d849",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/.cproject",
+    "source_path": "Bootloader/.cproject",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "b9c5716ec172169d82a0a2510d97087dad442877",
+    "source_sha256": "a0481381ef2dce96e2324406a0a61edda6438a060ed90c2bfb33a96d783a7a10",
+    "packaged_sha256": "a0481381ef2dce96e2324406a0a61edda6438a060ed90c2bfb33a96d783a7a10",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/.project",
+    "source_path": "Bootloader/.project",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "64eb49eaabf853078dfb6b440e3d6f01b904b7b6",
+    "source_sha256": "d445e0de1f2c314680ccd11efde1c99e3cc49cfa7ef006a7cf1ab8aca895a41e",
+    "packaged_sha256": "d445e0de1f2c314680ccd11efde1c99e3cc49cfa7ef006a7cf1ab8aca895a41e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/Inc/omnihand_bootloader.h",
+    "source_path": "Bootloader/Inc/omnihand_bootloader.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "28735a75bf6ff47a57c6589f2135b25a6a661369",
+    "source_sha256": "985c0922752a9e78e325ce8185698289b56a049dc271e2d0c41343f88498b73c",
+    "packaged_sha256": "985c0922752a9e78e325ce8185698289b56a049dc271e2d0c41343f88498b73c",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/Makefile",
+    "source_path": "Bootloader/Makefile",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "7448dfaba2c4092dc7c516953135c22356b16edd",
+    "source_sha256": "43ae76732bbc5677370574869d01e0d8f4b890e2558ea663730524bf2f19fbf1",
+    "packaged_sha256": "43ae76732bbc5677370574869d01e0d8f4b890e2558ea663730524bf2f19fbf1",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/STM32G474CETX_BOOT.ld",
+    "source_path": "Bootloader/STM32G474CETX_BOOT.ld",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "fd8cea09b8592e82521513acdffa2579db68e76f",
+    "source_sha256": "10f36ba772696e719db0646ebe497e51f21b6be4758999b68af931bca25b768e",
+    "packaged_sha256": "10f36ba772696e719db0646ebe497e51f21b6be4758999b68af931bca25b768e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/Src/omnihand_bootloader.c",
+    "source_path": "Bootloader/Src/omnihand_bootloader.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0c71d48fa2de60642ba6fc0dd246f13c2b09e343",
+    "source_sha256": "17d7920a0ab286833028f6a3b780ea14f1989c4e171acdb79e67b4ae541de6a1",
+    "packaged_sha256": "17d7920a0ab286833028f6a3b780ea14f1989c4e171acdb79e67b4ae541de6a1",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/Src/syscalls.c",
+    "source_path": "Bootloader/Src/syscalls.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5b237b96fb19b93a5d419f57a42bffdced0fc568",
+    "source_sha256": "3d78713dcf03865df1908850b4ed467bb921954d9121c0b81a59a3ad4453abcc",
+    "packaged_sha256": "3d78713dcf03865df1908850b4ed467bb921954d9121c0b81a59a3ad4453abcc",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/Src/sysmem.c",
+    "source_path": "Bootloader/Src/sysmem.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "84312b76b331e3cc0b62b661e8439e3d4571dac8",
+    "source_sha256": "e03f81988a8dad78fa36c1c5a9e1100887bcefec32890cb7a97bb04b1535594e",
+    "packaged_sha256": "e03f81988a8dad78fa36c1c5a9e1100887bcefec32890cb7a97bb04b1535594e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Bootloader/Src/system_stm32g4xx.c",
+    "source_path": "Bootloader/Src/system_stm32g4xx.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "7eaeca7b922e9f255c28ee4c6133da7efc12b76f",
+    "source_sha256": "75b6e6d0ea1118704ece222727da1054e3e9148281f417b0f3f742908a878ece",
+    "packaged_sha256": "75b6e6d0ea1118704ece222727da1054e3e9148281f417b0f3f742908a878ece",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Inc/FreeRTOSConfig.h",
+    "source_path": "Core/Inc/FreeRTOSConfig.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "c52ea88d4d3c2cb9b7bb10b997aad263d7d187ef",
+    "source_sha256": "afc17e5be6ca9863cb9cedafafe4ecf3b64b523989cb586c0ea9aae1d64f3cb8",
+    "packaged_sha256": "afc17e5be6ca9863cb9cedafafe4ecf3b64b523989cb586c0ea9aae1d64f3cb8",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Inc/main.h",
+    "source_path": "Core/Inc/main.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a9a6ef57802353b036c7ebe3ff38d78f0108868e",
+    "source_sha256": "78184dacbea19e161f0c18628c71be72637ce5b295936406a202616e82aaa726",
+    "packaged_sha256": "78184dacbea19e161f0c18628c71be72637ce5b295936406a202616e82aaa726",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Inc/omnihand_controller.h",
+    "source_path": "Core/Inc/omnihand_controller.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "180f8f6cb63cd067bf4851952b4165cb33c4e97e",
+    "source_sha256": "61075f8da3bcdad29c0c1ec855e1b8793602c16bfef7913dba3a3e061116a470",
+    "packaged_sha256": "61075f8da3bcdad29c0c1ec855e1b8793602c16bfef7913dba3a3e061116a470",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Inc/stm32g4xx_hal_conf.h",
+    "source_path": "Core/Inc/stm32g4xx_hal_conf.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "6a8ebf79ba2f92c7e30ae739d889fd57c5905377",
+    "source_sha256": "eacda24d616929366166227438bdeacde425c2923e492e9603b9dcc1b302fd0c",
+    "packaged_sha256": "eacda24d616929366166227438bdeacde425c2923e492e9603b9dcc1b302fd0c",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Inc/stm32g4xx_it.h",
+    "source_path": "Core/Inc/stm32g4xx_it.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "ce31ccebbee5556d3fa307d4c9b14463ee5eebe4",
+    "source_sha256": "1e3ccba3626a8c09f797e3a65852553b36c5d3d936bb9b232d86d22dec08bcea",
+    "packaged_sha256": "1e3ccba3626a8c09f797e3a65852553b36c5d3d936bb9b232d86d22dec08bcea",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Inc/ws2812b.h",
+    "source_path": "Core/Inc/ws2812b.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0fc6851e7eec988046fcbfb7249a62d06c530566",
+    "source_sha256": "7051e79c86f37c123b7f0c62c5cca14cb2994831c1fcc3b9eaecacc2045e5dd8",
+    "packaged_sha256": "7051e79c86f37c123b7f0c62c5cca14cb2994831c1fcc3b9eaecacc2045e5dd8",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/app_freertos.c",
+    "source_path": "Core/Src/app_freertos.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0418a10432f68024b32366bd1ab51bd14fd75084",
+    "source_sha256": "92d2d6399e85d09fe1844699a0abfd484a45819577be86cd38e5bff8e6a6202d",
+    "packaged_sha256": "92d2d6399e85d09fe1844699a0abfd484a45819577be86cd38e5bff8e6a6202d",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/main.c",
+    "source_path": "Core/Src/main.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "fe87f154df320d7a416b07f8fe9289d470c42a97",
+    "source_sha256": "3e20488c3709f821f70c77457ba694d24e704302476797d073b948885c95ff36",
+    "packaged_sha256": "3e20488c3709f821f70c77457ba694d24e704302476797d073b948885c95ff36",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/omnihand_controller.c",
+    "source_path": "Core/Src/omnihand_controller.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "755799af2f75f1c2317c3897d8c8a84aa8757d61",
+    "source_sha256": "0ec8d3ff98afa128f3af2c7fb273ab5c1646a9994c3bcf161905e98ec7510889",
+    "packaged_sha256": "0ec8d3ff98afa128f3af2c7fb273ab5c1646a9994c3bcf161905e98ec7510889",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/stm32g4xx_hal_msp.c",
+    "source_path": "Core/Src/stm32g4xx_hal_msp.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "2bc2260bb1225a8a22795c5a718ed7d0f412be9d",
+    "source_sha256": "d038a30991ad06877bc0f064a98df9bd5ff7a66901c8a8344c07c89ba5b0e6bd",
+    "packaged_sha256": "d038a30991ad06877bc0f064a98df9bd5ff7a66901c8a8344c07c89ba5b0e6bd",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/stm32g4xx_hal_timebase_tim.c",
+    "source_path": "Core/Src/stm32g4xx_hal_timebase_tim.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "99a38d8220badacd0b8b98312a2bf2da3fdb26c4",
+    "source_sha256": "bb8cf3245538e9073e211d742bd9332126dafbb003cbf8783a0fced55c4eab38",
+    "packaged_sha256": "bb8cf3245538e9073e211d742bd9332126dafbb003cbf8783a0fced55c4eab38",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/stm32g4xx_it.c",
+    "source_path": "Core/Src/stm32g4xx_it.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "9d93cf0f94f4a634d04ce98bc36cbf6905ea37c0",
+    "source_sha256": "1846153d234f2cae597870b9900d2cb2a42c0b93d79d84b92240a48aaf98c61c",
+    "packaged_sha256": "1846153d234f2cae597870b9900d2cb2a42c0b93d79d84b92240a48aaf98c61c",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/syscalls.c",
+    "source_path": "Core/Src/syscalls.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "f4278b7ba9651aff4838ae75dfac4ffb969bf142",
+    "source_sha256": "ffa123ab0221b76985011640ca34e986047071f45802a48b2ea7588a305a9738",
+    "packaged_sha256": "ffa123ab0221b76985011640ca34e986047071f45802a48b2ea7588a305a9738",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/sysmem.c",
+    "source_path": "Core/Src/sysmem.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "54081ac9b0107e5371a578307f7e73ffa435ad97",
+    "source_sha256": "066961e9c5b18922c66d684899fbd883b30ffdefec45bc0a4776e1ca501985ec",
+    "packaged_sha256": "066961e9c5b18922c66d684899fbd883b30ffdefec45bc0a4776e1ca501985ec",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/system_stm32g4xx.c",
+    "source_path": "Core/Src/system_stm32g4xx.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a8bea8916575db0121a3009a913cf8e11d2d1bb6",
+    "source_sha256": "871554e9032d8f193e7db7b132584bc5a13f1f1e73787799ab6368fa522b88f2",
+    "packaged_sha256": "871554e9032d8f193e7db7b132584bc5a13f1f1e73787799ab6368fa522b88f2",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Src/ws2812b.c",
+    "source_path": "Core/Src/ws2812b.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "3b1c923f38d076779deef8d32a87bfa3218640c3",
+    "source_sha256": "0e07a8fdb002ebe34fdbf0c4f14f12ad4e8baa8e2bfcbc66a0f7538b4e64ac18",
+    "packaged_sha256": "0e07a8fdb002ebe34fdbf0c4f14f12ad4e8baa8e2bfcbc66a0f7538b4e64ac18",
+    "modified": false
+  },
+  {
+    "path": "firmware/Core/Startup/startup_stm32g474cetx.s",
+    "source_path": "Core/Startup/startup_stm32g474cetx.s",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e7a2c61fcd8d47e8812ea30c3951d9c88ba9e5f7",
+    "source_sha256": "9145d66f4689c8c98f4bcf22b1804061b24d340dd6b4cb822f1f6469bf3c2aa9",
+    "packaged_sha256": "9145d66f4689c8c98f4bcf22b1804061b24d340dd6b4cb822f1f6469bf3c2aa9",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h",
+    "source_path": "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "1899d0a5305683c47c5d661d0e2027dd77d9c7b2",
+    "source_sha256": "30809cefe29d321fd89e67f0f5026c43ddd61d33356dead0409b4ec7534d13f9",
+    "packaged_sha256": "30809cefe29d321fd89e67f0f5026c43ddd61d33356dead0409b4ec7534d13f9",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h",
+    "source_path": "Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "55f8126ec53a0dd8ebe129d00afaaf4f9750d56a",
+    "source_sha256": "0b5ff3d6f95da921add6e55b69fea40f707cdc7052f1fc608597592678a7dd7a",
+    "packaged_sha256": "0b5ff3d6f95da921add6e55b69fea40f707cdc7052f1fc608597592678a7dd7a",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h",
+    "source_path": "Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "ed341a8ef6b3428a8e8fe4b2292704975c44a245",
+    "source_sha256": "6d22a865f2d31e9fa276d1932bb70b60684f4ebda6d0c4dba8dae267fccc13d9",
+    "packaged_sha256": "6d22a865f2d31e9fa276d1932bb70b60684f4ebda6d0c4dba8dae267fccc13d9",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Device/ST/STM32G4xx/LICENSE.txt",
+    "source_path": "Drivers/CMSIS/Device/ST/STM32G4xx/LICENSE.txt",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "872e82b467048e278c4c62de79b9ed601d3bd69c",
+    "source_sha256": "d65cad1327eb8dae95d0aeab71fb22505f99a3d7cd1ce2530d7d40c52aece002",
+    "packaged_sha256": "d65cad1327eb8dae95d0aeab71fb22505f99a3d7cd1ce2530d7d40c52aece002",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/cmsis_armcc.h",
+    "source_path": "Drivers/CMSIS/Include/cmsis_armcc.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "59f173ac71b996c8615e3c1804963c8b4c311cde",
+    "source_sha256": "e6ba28e21b5a3cd44d4e2d2981e37568f419e5df693c8b58e87674fbdf28deeb",
+    "packaged_sha256": "e6ba28e21b5a3cd44d4e2d2981e37568f419e5df693c8b58e87674fbdf28deeb",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/cmsis_armclang.h",
+    "source_path": "Drivers/CMSIS/Include/cmsis_armclang.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e917f357a328c66909aac8cefea5891211481e3e",
+    "source_sha256": "99b25ab977f383840994cb456ae3f259a5c9b036cb6a0d8c003b7cbba4f6123a",
+    "packaged_sha256": "99b25ab977f383840994cb456ae3f259a5c9b036cb6a0d8c003b7cbba4f6123a",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/cmsis_armclang_ltm.h",
+    "source_path": "Drivers/CMSIS/Include/cmsis_armclang_ltm.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "feec32405974c068e9baf77f6b1dcbf070755fec",
+    "source_sha256": "31622280a8296b67bdace0539710a3cfbf828b71f88bd0d5ccc5d7d291ab3a9f",
+    "packaged_sha256": "31622280a8296b67bdace0539710a3cfbf828b71f88bd0d5ccc5d7d291ab3a9f",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/cmsis_compiler.h",
+    "source_path": "Drivers/CMSIS/Include/cmsis_compiler.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "adbf296f15a47a93e5058abddad6742bb4b9854d",
+    "source_sha256": "869640702d811c4c63abb52206715c891a93fd03be954df5ad40d378355af3d6",
+    "packaged_sha256": "869640702d811c4c63abb52206715c891a93fd03be954df5ad40d378355af3d6",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/cmsis_gcc.h",
+    "source_path": "Drivers/CMSIS/Include/cmsis_gcc.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "3ddcc58b69f6a8d60f614df45fb98932b07ac9c2",
+    "source_sha256": "0837f98e834d6a529854c8c86336e9d99eb8e379bf1deb964858d7863950f862",
+    "packaged_sha256": "0837f98e834d6a529854c8c86336e9d99eb8e379bf1deb964858d7863950f862",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/cmsis_iccarm.h",
+    "source_path": "Drivers/CMSIS/Include/cmsis_iccarm.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "12d68fd9a63b37d3a94c1114213cdd161dddbb6d",
+    "source_sha256": "a40c60d322903d410fe892c2eccb92d82d8876dce605fbb4cb563d52182aeb16",
+    "packaged_sha256": "a40c60d322903d410fe892c2eccb92d82d8876dce605fbb4cb563d52182aeb16",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/cmsis_version.h",
+    "source_path": "Drivers/CMSIS/Include/cmsis_version.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "f2e2746626afefeebcc3435ef433895b5bcc4cdb",
+    "source_sha256": "dd03af200b23bdd8d091ffa7beb3d1a2c4fc5611557567bd57ec613205f6df1f",
+    "packaged_sha256": "dd03af200b23bdd8d091ffa7beb3d1a2c4fc5611557567bd57ec613205f6df1f",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_armv81mml.h",
+    "source_path": "Drivers/CMSIS/Include/core_armv81mml.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "8441e57fb1b917bc669588a6cc94b439b565374d",
+    "source_sha256": "fb6ff226bc14b8730b3d5c5e49a32514de811b485dc3f0543045ffffd8787f85",
+    "packaged_sha256": "fb6ff226bc14b8730b3d5c5e49a32514de811b485dc3f0543045ffffd8787f85",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_armv8mbl.h",
+    "source_path": "Drivers/CMSIS/Include/core_armv8mbl.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "344dca51483e7388f6681ea89b7508a29a276a25",
+    "source_sha256": "319fd8c698098a16f2775fe292b734c91aaeec3feee418e515cc3a1761edec76",
+    "packaged_sha256": "319fd8c698098a16f2775fe292b734c91aaeec3feee418e515cc3a1761edec76",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_armv8mml.h",
+    "source_path": "Drivers/CMSIS/Include/core_armv8mml.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5ddb8aeda7f58da418da42f6da1403f4925fdc8c",
+    "source_sha256": "1778fd691a0768dbee4fbe537b3cc4d03fcfab4ab9f60e31ec52605364f3dd36",
+    "packaged_sha256": "1778fd691a0768dbee4fbe537b3cc4d03fcfab4ab9f60e31ec52605364f3dd36",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm0.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm0.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "cafae5a0a73644129a486644044b54eedee18d11",
+    "source_sha256": "20300b57c02d5b7b34c7b58bf7009e81713a60f44ca2a338f67cb4b473f4f3c4",
+    "packaged_sha256": "20300b57c02d5b7b34c7b58bf7009e81713a60f44ca2a338f67cb4b473f4f3c4",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm0plus.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm0plus.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "d104965db5198d5b45737d48abb3981fc1936ba2",
+    "source_sha256": "4b79d5bf9f9165ddae727c9f035f82fb0ea85ceee2587b503d5d7bcd172d2df9",
+    "packaged_sha256": "4b79d5bf9f9165ddae727c9f035f82fb0ea85ceee2587b503d5d7bcd172d2df9",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm1.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm1.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "76b4569743a651d8c8188924c487c159ec3132a3",
+    "source_sha256": "c243c4afb291068fe7078d2911b2f0001e78a4d5466c26728611b06147d65c2b",
+    "packaged_sha256": "c243c4afb291068fe7078d2911b2f0001e78a4d5466c26728611b06147d65c2b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm23.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm23.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "b79c6af0b1edb390960a492a0fdd56cf0ac5e13f",
+    "source_sha256": "009f762a79b693f7f82efc9298a33a14765c06dbd4cb2bf5c9b4ffbb6f7e56ff",
+    "packaged_sha256": "009f762a79b693f7f82efc9298a33a14765c06dbd4cb2bf5c9b4ffbb6f7e56ff",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm3.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm3.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "8157ca782da2c1d0515ec4be7252534f039ce562",
+    "source_sha256": "efefef85cd419652f5b7c1074ede2f5c24da943528c5156de8d2a194de1888dc",
+    "packaged_sha256": "efefef85cd419652f5b7c1074ede2f5c24da943528c5156de8d2a194de1888dc",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm33.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm33.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "7fed59a88e31707a7fc126bd96f5b9cb84d8b1fd",
+    "source_sha256": "3e50058f0d08b8d8897fec65e636e2f96635d1f8bcef37d2dec289e834539548",
+    "packaged_sha256": "3e50058f0d08b8d8897fec65e636e2f96635d1f8bcef37d2dec289e834539548",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm35p.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm35p.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5579c823068095053751a108d29b2af612d8541e",
+    "source_sha256": "32dbde7edb75784b23411639fa8cb8ecd3a3da26f923530b9ae606e010fcae57",
+    "packaged_sha256": "32dbde7edb75784b23411639fa8cb8ecd3a3da26f923530b9ae606e010fcae57",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm4.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm4.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "12c023b8017d9f712b2bdad1f27a0308310e14ba",
+    "source_sha256": "cdc0c5ab9ba0f24c065e891d26c3e686ed04106700ce6a572cc7e83e71965b59",
+    "packaged_sha256": "cdc0c5ab9ba0f24c065e891d26c3e686ed04106700ce6a572cc7e83e71965b59",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_cm7.h",
+    "source_path": "Drivers/CMSIS/Include/core_cm7.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "c4515d8fa3196e587d820b521c27c30c580010c3",
+    "source_sha256": "ff629c5bf98a8caadf360d0bcc48e1042fefa19995f7b64855d5e81e4c2e81cb",
+    "packaged_sha256": "ff629c5bf98a8caadf360d0bcc48e1042fefa19995f7b64855d5e81e4c2e81cb",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_sc000.h",
+    "source_path": "Drivers/CMSIS/Include/core_sc000.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "cf92577b63e45ccdf3f42cf1d179999aee41c9bd",
+    "source_sha256": "e306205844323c8fe4cc3e5433c91ed34d9d5055ed11eceef03401fdfb0c3600",
+    "packaged_sha256": "e306205844323c8fe4cc3e5433c91ed34d9d5055ed11eceef03401fdfb0c3600",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/core_sc300.h",
+    "source_path": "Drivers/CMSIS/Include/core_sc300.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "40f3af81becf238f2ed2a3cf3e3cfa4b78dffa16",
+    "source_sha256": "cddd97bb6172b5cdad96a48445124a6d97a449546f5617e48f03847cbc4a09a4",
+    "packaged_sha256": "cddd97bb6172b5cdad96a48445124a6d97a449546f5617e48f03847cbc4a09a4",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/mpu_armv7.h",
+    "source_path": "Drivers/CMSIS/Include/mpu_armv7.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "66ef59b4a0bff6e7f2d077cbaa235b55f5e1bfb2",
+    "source_sha256": "e504a7d47dfdb3d61dfae3cf08d27ba9bc69aa4b2b81ca568efdafd65d6abdcc",
+    "packaged_sha256": "e504a7d47dfdb3d61dfae3cf08d27ba9bc69aa4b2b81ca568efdafd65d6abdcc",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/mpu_armv8.h",
+    "source_path": "Drivers/CMSIS/Include/mpu_armv8.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0041d4dc6ff536afb59c5863d21f6ced2b42531f",
+    "source_sha256": "95a05e406c38cb770621f07ac066b8c89b90874a50559ec9b10c9587b6049503",
+    "packaged_sha256": "95a05e406c38cb770621f07ac066b8c89b90874a50559ec9b10c9587b6049503",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/Include/tz_context.h",
+    "source_path": "Drivers/CMSIS/Include/tz_context.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0d09749f3a5066f0e061783a1e67972b72ab61a7",
+    "source_sha256": "7fcc21fc190f6fd970390e9caaa6a86d72fd10f9edf4efab36f12aecf1a8baa0",
+    "packaged_sha256": "7fcc21fc190f6fd970390e9caaa6a86d72fd10f9edf4efab36f12aecf1a8baa0",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/CMSIS/LICENSE.txt",
+    "source_path": "Drivers/CMSIS/LICENSE.txt",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "8dada3edaf50dbc082c9a125058f25def75e625a",
+    "source_sha256": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363",
+    "packaged_sha256": "e03ba41d7fab20700769fe4118bab50d800cb74f990353a05d2f5fff1c228363",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "4aba5afbe1927fb16299510a2f98253e22d2c654",
+    "source_sha256": "883d8f5fb1dba5837c5a035a1c914e229afb8600b3748bb495ff036a83f19d82",
+    "packaged_sha256": "883d8f5fb1dba5837c5a035a1c914e229afb8600b3748bb495ff036a83f19d82",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5786f8a4281bdc999bbd4afa77471ac77d50c61c",
+    "source_sha256": "40904671bfa13c74f64ec8d3ad02d5020c05f30344a869f59176adbb682da89a",
+    "packaged_sha256": "40904671bfa13c74f64ec8d3ad02d5020c05f30344a869f59176adbb682da89a",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0fd9deec3449c14030125d45e00cd1037c9653bb",
+    "source_sha256": "0bbfe9591ef28785eae783c6129c30d5306acd4bc4f110a038624ed404e15a38",
+    "packaged_sha256": "0bbfe9591ef28785eae783c6129c30d5306acd4bc4f110a038624ed404e15a38",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "dcb73f67791a3cbde141aee02faa246f072d7105",
+    "source_sha256": "ab2952b29573de29f563d72796fd7daa519b50941c6837e37119abc7a6c4032e",
+    "packaged_sha256": "ab2952b29573de29f563d72796fd7daa519b50941c6837e37119abc7a6c4032e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "8ba1b6130a1b52c97e1659692a09fb53a0c05b53",
+    "source_sha256": "599c24dc1e503d4e455e181354bb32d9ef7128d9fc9e6a7c0efa235d1ec25e3d",
+    "packaged_sha256": "599c24dc1e503d4e455e181354bb32d9ef7128d9fc9e6a7c0efa235d1ec25e3d",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "606db3bc434972c17e1ac5d84eba57b362b9f047",
+    "source_sha256": "f3faea3c9032771996286700e9e46e9cb4ff57e55466847ec375b220a4a8f076",
+    "packaged_sha256": "f3faea3c9032771996286700e9e46e9cb4ff57e55466847ec375b220a4a8f076",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "4908976adcf981d6ddb9724f2efff239b057681d",
+    "source_sha256": "99b398a1ff5233a092950154083b3847e628320839bf7b37b1662a7356bde7fa",
+    "packaged_sha256": "99b398a1ff5233a092950154083b3847e628320839bf7b37b1662a7356bde7fa",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_fdcan.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_fdcan.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e956f7f693ec5d03ed932061c2e0013a384ba442",
+    "source_sha256": "0554da53799386c80d48e642c283cccc7a93e27e6d0e81b21f33680c250f372b",
+    "packaged_sha256": "0554da53799386c80d48e642c283cccc7a93e27e6d0e81b21f33680c250f372b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "98f78f0152ff1cf1d80a5461ebd33c785419288d",
+    "source_sha256": "fe7a6d94750915eebc087a52ac65da328c7f7771503cfc1e2d1ae0580c2ad459",
+    "packaged_sha256": "fe7a6d94750915eebc087a52ac65da328c7f7771503cfc1e2d1ae0580c2ad459",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "f32e8102eafa0e3c7674cbf8091c635084de1559",
+    "source_sha256": "2c1410da6d963932d8022a628d0db5b5e62ae13f6f833da37655c12e465ff750",
+    "packaged_sha256": "2c1410da6d963932d8022a628d0db5b5e62ae13f6f833da37655c12e465ff750",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "753bb338719f9fbd9cb19dca48d96d5561f6e3e2",
+    "source_sha256": "a85f10e72d018483d0732ad8acdd3a07e54b5df9d260fb8c5d73d4ecc491cf8b",
+    "packaged_sha256": "a85f10e72d018483d0732ad8acdd3a07e54b5df9d260fb8c5d73d4ecc491cf8b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "d0954d040c73109119eff81afd9998b0783ff69f",
+    "source_sha256": "ce116d2639027df3a8ab7fe9d18fc47621b6b3f143b74c5980a2f5763eb63b6c",
+    "packaged_sha256": "ce116d2639027df3a8ab7fe9d18fc47621b6b3f143b74c5980a2f5763eb63b6c",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e1513a213383adb7b5825f25e47a4bff57ab865d",
+    "source_sha256": "cc7a0c9b893177c0637b89dc8a074c9afeb40aea41408157f17f95834f186579",
+    "packaged_sha256": "cc7a0c9b893177c0637b89dc8a074c9afeb40aea41408157f17f95834f186579",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_i2c.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_i2c.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0a0781d2f69b0fcd33da3c50909a22de9c962946",
+    "source_sha256": "74cbada25b9385a1712a6d3106701915e32811439f900d52f43492b9894f93ab",
+    "packaged_sha256": "74cbada25b9385a1712a6d3106701915e32811439f900d52f43492b9894f93ab",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_i2c_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_i2c_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "840beeaed8b578359734545c4673d1563551df5b",
+    "source_sha256": "d7fd7703dbe8a62fd94d8eb112a10ca177146d17d8f019116955fdb7e855c5f9",
+    "packaged_sha256": "d7fd7703dbe8a62fd94d8eb112a10ca177146d17d8f019116955fdb7e855c5f9",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pcd.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pcd.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "1aee8202d1ea79acbe4e57c7657062606a371a90",
+    "source_sha256": "28b194ddf32119edee8fba9c0e50b71502cb4e0ac6cb837bd5c52c94907eb2f1",
+    "packaged_sha256": "28b194ddf32119edee8fba9c0e50b71502cb4e0ac6cb837bd5c52c94907eb2f1",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pcd_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pcd_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "afb606d6f6492ccccc02ddf670b6dbfe2333dcc8",
+    "source_sha256": "12063058e041c5c5ba60a115da6c29c377fd80f3ac44eca1070716560bfe8f3b",
+    "packaged_sha256": "12063058e041c5c5ba60a115da6c29c377fd80f3ac44eca1070716560bfe8f3b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "57422ee35a291b9ba5a5ff464a39b6e41961b349",
+    "source_sha256": "ba168796b54af16c36b18caf09c8e468342cbb4199be1efb3f651b274c3bbd1b",
+    "packaged_sha256": "ba168796b54af16c36b18caf09c8e468342cbb4199be1efb3f651b274c3bbd1b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "79fc57f500cb78e3865e70c1d8acb6364f140823",
+    "source_sha256": "69bd2491e24607959765918442df69ce30af28a86004091f5b9ef8810d30c2e9",
+    "packaged_sha256": "69bd2491e24607959765918442df69ce30af28a86004091f5b9ef8810d30c2e9",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "c8f077352d667ad2ac0fa7daa0844d7ad1fa66bd",
+    "source_sha256": "025222e49ca424456a5853dd4ea0c3c4bc13b34ec153c174788289ce3300c5ba",
+    "packaged_sha256": "025222e49ca424456a5853dd4ea0c3c4bc13b34ec153c174788289ce3300c5ba",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "6cebf277957987766d2090792d50e8a281a58903",
+    "source_sha256": "6b48de62aa69c57ac3a6c7be3304a06c90f2734f7d13af6061ad8ac44544b866",
+    "packaged_sha256": "6b48de62aa69c57ac3a6c7be3304a06c90f2734f7d13af6061ad8ac44544b866",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_spi.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_spi.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "fbfb757b9f528fe778987a745b5b324c92d018d9",
+    "source_sha256": "d37ba4a9fe2f57fe62ddd9bcf5c769d872d2e5875a443a7a81d7a5486d765eb0",
+    "packaged_sha256": "d37ba4a9fe2f57fe62ddd9bcf5c769d872d2e5875a443a7a81d7a5486d765eb0",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_spi_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_spi_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "991dac5e283f6b48a0a89e03b70b52db75984a17",
+    "source_sha256": "72ce374bdd9cc6e28341cfa6684d468bc32ac10dcf204fef00b84f719bc5d5c7",
+    "packaged_sha256": "72ce374bdd9cc6e28341cfa6684d468bc32ac10dcf204fef00b84f719bc5d5c7",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "034b6ad425096de02fceb169ca37d0fd70c6d2d7",
+    "source_sha256": "b1090e2b50e4cc8d734c93f054867391558d04c36b8b5fd6deb415321b2aa389",
+    "packaged_sha256": "b1090e2b50e4cc8d734c93f054867391558d04c36b8b5fd6deb415321b2aa389",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "339387f5c4e34d3946f17ab7fed08518eb797f58",
+    "source_sha256": "83a1dd29e78a3e3b9307a6ec37c953a91da18e0a3d1e479c59ccaed79f2caace",
+    "packaged_sha256": "83a1dd29e78a3e3b9307a6ec37c953a91da18e0a3d1e479c59ccaed79f2caace",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "bb06ee89f0eb41f1083fdb07efdbf5249164668b",
+    "source_sha256": "5e22ff9e29a83adb3faeb76b2839e87f87744d2515b27fda81d9c81e9b746ca8",
+    "packaged_sha256": "5e22ff9e29a83adb3faeb76b2839e87f87744d2515b27fda81d9c81e9b746ca8",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "34c17155ef510e40b6880e635a971d8eb2bbff23",
+    "source_sha256": "49645555da81c52d14f7e0746fb551e3e8ad636f7af792a1165a32716dfb754a",
+    "packaged_sha256": "49645555da81c52d14f7e0746fb551e3e8ad636f7af792a1165a32716dfb754a",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_bus.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_bus.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a3363469609020e63b48cbed404e8abdc385dad6",
+    "source_sha256": "3a4743dae623b111fd86133b674b1cd27f14163db19dd8f7871b2d7d340bfa29",
+    "packaged_sha256": "3a4743dae623b111fd86133b674b1cd27f14163db19dd8f7871b2d7d340bfa29",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_cortex.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_cortex.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5f9163974e0630204fae4c6701a9d0dea7ea185f",
+    "source_sha256": "eca8e583ea7ba0db998533ed5a6026308c7bcbdda856e6ad2f6d33d88bf57420",
+    "packaged_sha256": "eca8e583ea7ba0db998533ed5a6026308c7bcbdda856e6ad2f6d33d88bf57420",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_crs.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_crs.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "fcd3e5aaca8da532567acef51878c0d94837cdc4",
+    "source_sha256": "d208bbee5bd5eb80cb706f3f2e5d822b6c1ed0dff9b24e54853ba38afd8a2ca5",
+    "packaged_sha256": "d208bbee5bd5eb80cb706f3f2e5d822b6c1ed0dff9b24e54853ba38afd8a2ca5",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dma.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dma.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "515b32e06df83fde4b42f7fc84bebfdb081790c8",
+    "source_sha256": "c0d66ffda320dd6563ce04077e980e1a108adc519d3031bf09b00894dc6f834e",
+    "packaged_sha256": "c0d66ffda320dd6563ce04077e980e1a108adc519d3031bf09b00894dc6f834e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dmamux.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dmamux.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "28c640cfee9a0f21a4050ea29e2710adb76cff8a",
+    "source_sha256": "b1c5eded05a926fb0148c0d6fe31b25ee931690b7f621131578719b244b4576c",
+    "packaged_sha256": "b1c5eded05a926fb0148c0d6fe31b25ee931690b7f621131578719b244b4576c",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_exti.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_exti.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "cdebccfdcf7f49e1f2361b6bc863fb4141ece601",
+    "source_sha256": "c8bc901889f506d1bc9a2595982137f8b88043b6d598890d05f3052264d0d389",
+    "packaged_sha256": "c8bc901889f506d1bc9a2595982137f8b88043b6d598890d05f3052264d0d389",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "804bd05dec6202b05328aca2e1d0d972d03eee4b",
+    "source_sha256": "21d53ce9c1a1b2dba8c169425063d58c6f56e7283106bfad5b22239082fd82af",
+    "packaged_sha256": "21d53ce9c1a1b2dba8c169425063d58c6f56e7283106bfad5b22239082fd82af",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_i2c.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_i2c.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e64ae9288bb8888a05139578ae272b08be0bc50c",
+    "source_sha256": "8bb77defb26f1d10bbebf73b7a420d8ca4cfbd27b81eb063d6859bca7449c413",
+    "packaged_sha256": "8bb77defb26f1d10bbebf73b7a420d8ca4cfbd27b81eb063d6859bca7449c413",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_lpuart.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_lpuart.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e3f996ac1794ada68fc608c519498a78e2afbd1c",
+    "source_sha256": "5daa519d840b50fa91693380a858995aeec63f4a26d5f35eae03647f4ef6a362",
+    "packaged_sha256": "5daa519d840b50fa91693380a858995aeec63f4a26d5f35eae03647f4ef6a362",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_pwr.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_pwr.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e3c1bef8f6a5eda1c8acde3e3755767bb0e6d23a",
+    "source_sha256": "0f010ec9e19bb25d021ddc7e07202cc155bf88c6aa53e076180218c762fc4dcf",
+    "packaged_sha256": "0f010ec9e19bb25d021ddc7e07202cc155bf88c6aa53e076180218c762fc4dcf",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_rcc.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_rcc.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "9fef6c1432ab2bb77ebadbdcc073ac93746f85a3",
+    "source_sha256": "17d4b285717e0b0fb9733a35f6d8a78348d2ab1a234973c43cb3e3c8585a5df5",
+    "packaged_sha256": "17d4b285717e0b0fb9733a35f6d8a78348d2ab1a234973c43cb3e3c8585a5df5",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_system.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_system.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e90aebbacb8f14ceedc6c85640737ba5889e8c43",
+    "source_sha256": "6e1eb01d05cfd902c6d0b1bdd91f82e27698dc170829f143c86ab153e1b98450",
+    "packaged_sha256": "6e1eb01d05cfd902c6d0b1bdd91f82e27698dc170829f143c86ab153e1b98450",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "51058c8b3e2150ac3e85067367c595abb1c22d00",
+    "source_sha256": "a74a3d58dbf443af1d119bee822d17cc9b2010061754d00cd84a03acad32f2d0",
+    "packaged_sha256": "a74a3d58dbf443af1d119bee822d17cc9b2010061754d00cd84a03acad32f2d0",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usb.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usb.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "adced155eb19f8a04a31ea4d0e480acb2a7ac946",
+    "source_sha256": "ef0d94571e3c4ebde8565c78f656bd50f88a1dd69b7d65a74657a369e03100ff",
+    "packaged_sha256": "ef0d94571e3c4ebde8565c78f656bd50f88a1dd69b7d65a74657a369e03100ff",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_utils.h",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_utils.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "60510db505f6c97e43f58d5496657d4b112bf15a",
+    "source_sha256": "fb79a1e703f135b5c242d7cd14e16aba2370594809a429d55c7a24b67fb7d998",
+    "packaged_sha256": "fb79a1e703f135b5c242d7cd14e16aba2370594809a429d55c7a24b67fb7d998",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/LICENSE.txt",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/LICENSE.txt",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "3edc4d14644557136d3d0bb8724362a59cea8c98",
+    "source_sha256": "bdc7b0f98db4846279336431024c49a01d578a2ea1d19ec68797bbe33e718d2d",
+    "packaged_sha256": "bdc7b0f98db4846279336431024c49a01d578a2ea1d19ec68797bbe33e718d2d",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "ebe1bdf5ee7904c0b4af9ae3cf7ada80da1df6df",
+    "source_sha256": "15f9d05133ba1afebe2ba8c6ae45a6db594f81e8079574ee9df90e5c70b5b7c5",
+    "packaged_sha256": "15f9d05133ba1afebe2ba8c6ae45a6db594f81e8079574ee9df90e5c70b5b7c5",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5bb9c575897c0f36c128cdf6f1888313143299f9",
+    "source_sha256": "a42250184f3b61ac0b44496d59e9b44af3de5c092d6785c887c6dd47079004b1",
+    "packaged_sha256": "a42250184f3b61ac0b44496d59e9b44af3de5c092d6785c887c6dd47079004b1",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "4df270deb7d55cb1443ab848058c6f42e281291a",
+    "source_sha256": "fe89adbba32b1b83cb0cd5af980f1828c5580be18dce8be7a40877a32e757755",
+    "packaged_sha256": "fe89adbba32b1b83cb0cd5af980f1828c5580be18dce8be7a40877a32e757755",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "1f2e00067ba315e8b734bd99cbce6a6d7e763208",
+    "source_sha256": "5fcd4a21ed607b184aca271834634b3fbb22055a0e7eb62ece569aece1e1130f",
+    "packaged_sha256": "5fcd4a21ed607b184aca271834634b3fbb22055a0e7eb62ece569aece1e1130f",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "871928c6efd2b5a376e3aaa4adb98b6ca87de846",
+    "source_sha256": "8bb6a24fe9b82ca681e5300300e53f2ca0bf99aa065d67b254dc672c8f237cbd",
+    "packaged_sha256": "8bb6a24fe9b82ca681e5300300e53f2ca0bf99aa065d67b254dc672c8f237cbd",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "be0a0a656adedb20bc10721bc1ad921cc0ce95be",
+    "source_sha256": "58930733a54af83e8e9412147802f622c2e8d529e08e2cb6adb01e2efc69fcff",
+    "packaged_sha256": "58930733a54af83e8e9412147802f622c2e8d529e08e2cb6adb01e2efc69fcff",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0ddb6b4b84a1ddc0d6797ea31aabf29e26fa8872",
+    "source_sha256": "059064008e67964263a5ae639a148fc3894e85a3a00d98a5525c5c901d10eeec",
+    "packaged_sha256": "059064008e67964263a5ae639a148fc3894e85a3a00d98a5525c5c901d10eeec",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "073eb3187bc1ed6e3f2623f7b403397abc9aa2fb",
+    "source_sha256": "4b019830bcc92f3f311a33201ba6598f4ed8ea7e35ea6026f316a46bc68ca55b",
+    "packaged_sha256": "4b019830bcc92f3f311a33201ba6598f4ed8ea7e35ea6026f316a46bc68ca55b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a74120af1243d486b4e80e4a4b75b917e6a6e217",
+    "source_sha256": "956099bc60b7b449fcc57ae69b1ee870f1a5007e1e74ee1c110289a79e494e19",
+    "packaged_sha256": "956099bc60b7b449fcc57ae69b1ee870f1a5007e1e74ee1c110289a79e494e19",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a802626cf6c180cd731d36d682bba9c09125bc59",
+    "source_sha256": "d30c0850cb31925cc295b8615c56a1512be70267dec04586fcab9f19b8f5cd66",
+    "packaged_sha256": "d30c0850cb31925cc295b8615c56a1512be70267dec04586fcab9f19b8f5cd66",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_i2c.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_i2c.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "59da55da72ae6a7ca378dc5db4bf33ff2ca21db5",
+    "source_sha256": "d00ffdca7f7a4db182c8ba95b94b4c931de6b6add4e0a4319d992cc28ed15893",
+    "packaged_sha256": "d00ffdca7f7a4db182c8ba95b94b4c931de6b6add4e0a4319d992cc28ed15893",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_i2c_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_i2c_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "ee9613c25ad8179fe0e93f6ccd0f703542661483",
+    "source_sha256": "2654b738b2bee24d619686f11e6835a8da3ccce3950873943a8a65d36d9a0945",
+    "packaged_sha256": "2654b738b2bee24d619686f11e6835a8da3ccce3950873943a8a65d36d9a0945",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "8e93289f8ba008e474826849d5263f04c1026cb4",
+    "source_sha256": "e54f6115e5056184e7531cf7918e5ce122dbb1046cd58ea0f4e32af65c0e378d",
+    "packaged_sha256": "e54f6115e5056184e7531cf7918e5ce122dbb1046cd58ea0f4e32af65c0e378d",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pcd_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "cb53de69365b507a6a2f7ed3c4cce2c5a526fea6",
+    "source_sha256": "c212240f7f519270ab112c84dc5909b916ab4f2a70f6b394e01187ace60533a7",
+    "packaged_sha256": "c212240f7f519270ab112c84dc5909b916ab4f2a70f6b394e01187ace60533a7",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "4ba4a38462758c316e2197ce806e4a83fbe66302",
+    "source_sha256": "09d0fdbe0d56c09237499d1fbbeacd6c0072e14f4e3645aa1d653ac8af66ae04",
+    "packaged_sha256": "09d0fdbe0d56c09237499d1fbbeacd6c0072e14f4e3645aa1d653ac8af66ae04",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5ec00b2e9ec18bd3c92ae6408048f2dabdb06b6f",
+    "source_sha256": "546bc84011e649295f9b65c813fed11e7cde1522bab897ec10afce344bdba978",
+    "packaged_sha256": "546bc84011e649295f9b65c813fed11e7cde1522bab897ec10afce344bdba978",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "884a75ca3a4e98268b2bd6d95bc3c700f47ed28c",
+    "source_sha256": "0e9b150118481bf77cf46e79568a56d2a4762b9593ff3a8c8314434d81875df6",
+    "packaged_sha256": "0e9b150118481bf77cf46e79568a56d2a4762b9593ff3a8c8314434d81875df6",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "d56836e7bdcecf2d2bcb67f35020637b596d44dd",
+    "source_sha256": "11ae017379cc8065e1e9f8823bcbfc04cdf7912765ca7af7ca043d571ef16d6f",
+    "packaged_sha256": "11ae017379cc8065e1e9f8823bcbfc04cdf7912765ca7af7ca043d571ef16d6f",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "616b4507ac4104d5f98e143eec394792bfd331a4",
+    "source_sha256": "ddfe50976d3bfda5081701c0ac5590f6ab4181abd1c487d25a13ff45028159d7",
+    "packaged_sha256": "ddfe50976d3bfda5081701c0ac5590f6ab4181abd1c487d25a13ff45028159d7",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_spi_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "dfc1dd7ab93a9881dc10dda94c1aa395cb62460b",
+    "source_sha256": "da54b3e8e70e0765969a739e6adbbc1cf047212dbbe1689e836a64697f85b293",
+    "packaged_sha256": "da54b3e8e70e0765969a739e6adbbc1cf047212dbbe1689e836a64697f85b293",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "722543765b19435f49917cf6f324830a6ebb80f5",
+    "source_sha256": "484d8a570dac75a0f21c3ddcb7132a59aa53171921d8bd649abbc0002265ec7a",
+    "packaged_sha256": "484d8a570dac75a0f21c3ddcb7132a59aa53171921d8bd649abbc0002265ec7a",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e029030371181b274a07a038d22246f791659dfd",
+    "source_sha256": "fd5e5dc9a506f66849547b7acc9e503be931f64103459536c39d1f18b112c9c4",
+    "packaged_sha256": "fd5e5dc9a506f66849547b7acc9e503be931f64103459536c39d1f18b112c9c4",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "2ca90c8118d78d2e0b072f4e939587cf40a17834",
+    "source_sha256": "a4e6af21b61ddc9aff4f10790c686b79f9b61ea344e72869d37bdb128b5380fe",
+    "packaged_sha256": "a4e6af21b61ddc9aff4f10790c686b79f9b61ea344e72869d37bdb128b5380fe",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "30fd9906082bc4c890a0ffabae4183b104155a6c",
+    "source_sha256": "b936d5abb6579a35816741bcca681a58051c5160afb05d2a057baad320a49d5c",
+    "packaged_sha256": "b936d5abb6579a35816741bcca681a58051c5160afb05d2a057baad320a49d5c",
+    "modified": false
+  },
+  {
+    "path": "firmware/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usb.c",
+    "source_path": "Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usb.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "61a3edb098f7310a9ccb22cf8d4d4804e64cf783",
+    "source_sha256": "991d3a26bbf308bdac8c79df0afc7c16b7d7bc23cc71ce97f0bfb84c2310f278",
+    "packaged_sha256": "991d3a26bbf308bdac8c79df0afc7c16b7d7bc23cc71ce97f0bfb84c2310f278",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc/usbd_cdc.h",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc/usbd_cdc.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "89e4d05df60309b4201395b279dee586490242d8",
+    "source_sha256": "6ca41877bd0be60a4a4bf78b8cd284b9ab62961b6022e176b2d7772257c19638",
+    "packaged_sha256": "6ca41877bd0be60a4a4bf78b8cd284b9ab62961b6022e176b2d7772257c19638",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "631520bb627be25d539de09edceb62602e0fa18d",
+    "source_sha256": "84a6cde727cc68cfbe4cdc237e7a9d72d608c3ab4c0eb9ef48120f2d22cf33ae",
+    "packaged_sha256": "84a6cde727cc68cfbe4cdc237e7a9d72d608c3ab4c0eb9ef48120f2d22cf33ae",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_core.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "92f72705fdbdc028b05edebf5eba4f17bb823350",
+    "source_sha256": "36a686eb20fa1134faeccf073e291bafef9823d2e5dc75598b8d9cd361e41e54",
+    "packaged_sha256": "36a686eb20fa1134faeccf073e291bafef9823d2e5dc75598b8d9cd361e41e54",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ctlreq.h",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ctlreq.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "3495a9787076d2a376a2d4a360e752fd00a592df",
+    "source_sha256": "3925b92c779b3b4061bf238d8eb8761d560669c1077666f803ccba33bd233b36",
+    "packaged_sha256": "3925b92c779b3b4061bf238d8eb8761d560669c1077666f803ccba33bd233b36",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_def.h",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_def.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "4c4de6899aa3c19b8ed8c86dc46f6575e868b6d6",
+    "source_sha256": "46b1905d0b7da1470def9851fbf9d92695a8e12a5d421ad84410487452814704",
+    "packaged_sha256": "46b1905d0b7da1470def9851fbf9d92695a8e12a5d421ad84410487452814704",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Core/Inc/usbd_ioreq.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "c896b5ae333644100d658e2e3e7dc925a260186d",
+    "source_sha256": "99cdf3dd6012c0c51c410ab94a3e06f31064e554c1baacc957b2edfe0981dd6e",
+    "packaged_sha256": "99cdf3dd6012c0c51c410ab94a3e06f31064e554c1baacc957b2edfe0981dd6e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "fcca9af8f6a77fdd92d1190e91d77ba107e64e4f",
+    "source_sha256": "913a6194ad6f04a0d1ed7d9d19c22130054f3291b5f888d8cc776b61cb5be25b",
+    "packaged_sha256": "913a6194ad6f04a0d1ed7d9d19c22130054f3291b5f888d8cc776b61cb5be25b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "b7098546c12b58e5a95f47f0de06f9d25da762fc",
+    "source_sha256": "b8a647df8fbf1f6fe49b278990c84f97d768f7d044a5e65f007ddc7c3cc272bc",
+    "packaged_sha256": "b8a647df8fbf1f6fe49b278990c84f97d768f7d044a5e65f007ddc7c3cc272bc",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c",
+    "source_path": "Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "1e7e62d451706b242455cfbf2d927d4668da175d",
+    "source_sha256": "189870e743efcf7fb0a5f96fafb7f934a8f3295a7d15bd9cb5eb45c825259f18",
+    "packaged_sha256": "189870e743efcf7fb0a5f96fafb7f934a8f3295a7d15bd9cb5eb45c825259f18",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "711408a52a1d8a1940b94605d215d257680cf29e",
+    "source_sha256": "9f18b2e616411def39b415994b7fbe8e782a185e045c894ad2645c1ab7e83100",
+    "packaged_sha256": "9f18b2e616411def39b415994b7fbe8e782a185e045c894ad2645c1ab7e83100",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "69ac328cabd487b82f3dc5d011f8041ce27fb4e8",
+    "source_sha256": "0dd9ec29eb5862c4520eede87b05e063a4c80223555140c0187e80f97ae9e8aa",
+    "packaged_sha256": "0dd9ec29eb5862c4520eede87b05e063a4c80223555140c0187e80f97ae9e8aa",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "9774cc7b59c6708bd8985ddbf91f61745e53e9bd",
+    "source_sha256": "f116a1a3f842194aabbbeddf3d0f9f345ab7d35d4de7be0f04af289f9b1fdfc8",
+    "packaged_sha256": "f116a1a3f842194aabbbeddf3d0f9f345ab7d35d4de7be0f04af289f9b1fdfc8",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_mpool.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_mpool.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "cea5017eeb3f1558488d6941b2ef724b0e5169fa",
+    "source_sha256": "eed1c836ed2f0cde7d41a93da7e7e208c539d59162e872351526e1ddbd56b1b3",
+    "packaged_sha256": "eed1c836ed2f0cde7d41a93da7e7e208c539d59162e872351526e1ddbd56b1b3",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_os2.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/freertos_os2.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "c125e2a5b6d0633505a85e1fd1aec6ed41c0a046",
+    "source_sha256": "3ddb74193daf32483caee33e31a3ef0d40703e909e0e41e896839ccf37edcffc",
+    "packaged_sha256": "3ddb74193daf32483caee33e31a3ef0d40703e909e0e41e896839ccf37edcffc",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/LICENSE",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/LICENSE",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "2ce4711898ead34f160928a1632cf45d6c8376ea",
+    "source_sha256": "49678287e48228d68af25ed82841491552b0646e31a8080165758fa72b67105a",
+    "packaged_sha256": "49678287e48228d68af25ed82841491552b0646e31a8080165758fa72b67105a",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/croutine.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/croutine.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "9ce50030d3ffc1f7801f92cd35fb5073c39a8670",
+    "source_sha256": "e31cd1c9c280c919a92edc28885e9bebce589d4cfab71cefab832a73683200fb",
+    "packaged_sha256": "e31cd1c9c280c919a92edc28885e9bebce589d4cfab71cefab832a73683200fb",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/event_groups.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "bf4ec246a84ca5a97b7d8f62e987005040e717ce",
+    "source_sha256": "a72063c3977fad098a87a5430e04e9fc5b892d703e01fbe09ea907f67aacf20e",
+    "packaged_sha256": "a72063c3977fad098a87a5430e04e9fc5b892d703e01fbe09ea907f67aacf20e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "ceb469a7246450800088949f0d6923336b498fa6",
+    "source_sha256": "b7a81501c3f4ff9537df5c9a5e0231f37638cdc8324965ae10064128fded840f",
+    "packaged_sha256": "b7a81501c3f4ff9537df5c9a5e0231f37638cdc8324965ae10064128fded840f",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/StackMacros.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/StackMacros.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "56439917f0880dcfcbc4ec8a72edddb249317cb5",
+    "source_sha256": "c27d1653d2f7f34292387cab8a8b074426cc1ef73aeaa27663d56ba634f7f8ab",
+    "packaged_sha256": "c27d1653d2f7f34292387cab8a8b074426cc1ef73aeaa27663d56ba634f7f8ab",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/atomic.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/atomic.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "ceca69609b177e896ecf63f2c165768e18ee64ab",
+    "source_sha256": "b74ab6f4aae9a397565adb5f14c9d8e33b9f782a2e35f77535af751413ac68de",
+    "packaged_sha256": "b74ab6f4aae9a397565adb5f14c9d8e33b9f782a2e35f77535af751413ac68de",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "8d7069c0bd447c585e714c9d287031d35a85119b",
+    "source_sha256": "8df4c5eec7eb30262f09b7c47fc2eb0534a27721293b0d260a3398846494f9ac",
+    "packaged_sha256": "8df4c5eec7eb30262f09b7c47fc2eb0534a27721293b0d260a3398846494f9ac",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "21657b9dff83a0521ba5dfec6cddb6232513e046",
+    "source_sha256": "382f8a7a0e00240fb69911dff8d8515248beb9dadfe77c22c4e5544f49cc76eb",
+    "packaged_sha256": "382f8a7a0e00240fb69911dff8d8515248beb9dadfe77c22c4e5544f49cc76eb",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a87fdf374e15e62ce4d3738220a1c4329bfe561e",
+    "source_sha256": "3b9cbd64db721c4317544700fff4e42ac68d989f71b7d610b31087bb19175839",
+    "packaged_sha256": "3b9cbd64db721c4317544700fff4e42ac68d989f71b7d610b31087bb19175839",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/list.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/list.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a3e3024924e15c590a1b905a17741cbc0a584352",
+    "source_sha256": "f9b239f168976f7b167e054fa72616826f55ae4d74d76b87c9e70b2df079363f",
+    "packaged_sha256": "f9b239f168976f7b167e054fa72616826f55ae4d74d76b87c9e70b2df079363f",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/message_buffer.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/message_buffer.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0c3edb9c76d37d7b537016dfa85e417f10f05b2f",
+    "source_sha256": "504a77558f13b66fd1eec5adf4d81e274f0b54c12880424833c24f577be0800a",
+    "packaged_sha256": "504a77558f13b66fd1eec5adf4d81e274f0b54c12880424833c24f577be0800a",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_prototypes.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/mpu_prototypes.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a21b7a668a92b32ebc10f21697bc0ccd58dddb2e",
+    "source_sha256": "3fafd21399ef619a55b2f8112750d750685c8ae1cb458363d21ee37a105ac6e7",
+    "packaged_sha256": "3fafd21399ef619a55b2f8112750d750685c8ae1cb458363d21ee37a105ac6e7",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "5f63d4f2d12623e56930d7bf45ad657fdd42e97c",
+    "source_sha256": "c1fc47acdb79efb0fb8a0fb8a169ae4423fdc3a6d820b2f81d49e8e077c1ed48",
+    "packaged_sha256": "c1fc47acdb79efb0fb8a0fb8a169ae4423fdc3a6d820b2f81d49e8e077c1ed48",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/portable.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/portable.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a2099c33dd3c1e5390cf883676f2a11b9dd4fc2e",
+    "source_sha256": "39795c8dded505f24f53646ecd8192251851c74f366d2a5b0aae3fbfa68c191b",
+    "packaged_sha256": "39795c8dded505f24f53646ecd8192251851c74f366d2a5b0aae3fbfa68c191b",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0d95130b60df9496eea29ce4847045c1214e93da",
+    "source_sha256": "399814721d9735e91d74ca07be3974edb20639acb46a6792230ff9f61f67b353",
+    "packaged_sha256": "399814721d9735e91d74ca07be3974edb20639acb46a6792230ff9f61f67b353",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/queue.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/queue.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "52ccca551ea392627bc6de992601b35c0d05a3e8",
+    "source_sha256": "39d58a203f1b67fdb1099293914a2af9722d223586cfc5ff06e230e047919dea",
+    "packaged_sha256": "39d58a203f1b67fdb1099293914a2af9722d223586cfc5ff06e230e047919dea",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "787c791272483dd7094dcad769de6d99dc7a2164",
+    "source_sha256": "b9b2ff28a0c80fa21443690bb28de64c8b9451cccd57e484de0bcf02fc367575",
+    "packaged_sha256": "b9b2ff28a0c80fa21443690bb28de64c8b9451cccd57e484de0bcf02fc367575",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/stack_macros.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "b5bac0836e60f8041acecce632a3d0fa22fb4a7a",
+    "source_sha256": "7d1d30b6c9ae34bebb26b14402f78a59a35ae826f460a1ad28534c9590b32151",
+    "packaged_sha256": "7d1d30b6c9ae34bebb26b14402f78a59a35ae826f460a1ad28534c9590b32151",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "a8b68ad6738e595aeecc38b5b01b9a81d4e146b8",
+    "source_sha256": "0607fcca1927ba782a29a3814481d69db3569e6e53a68ebf2c01f5598a3af2b8",
+    "packaged_sha256": "0607fcca1927ba782a29a3814481d69db3569e6e53a68ebf2c01f5598a3af2b8",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/task.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/task.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "b0cc60b6e0af6a695341d0a46bfcdfe0345a229d",
+    "source_sha256": "830990f7b17b8e0ce3bdb0a7475d2cdc7d659eafff16b88a855c84c06a7a2a3e",
+    "packaged_sha256": "830990f7b17b8e0ce3bdb0a7475d2cdc7d659eafff16b88a855c84c06a7a2a3e",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/include/timers.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/include/timers.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "307ea1f98d41d9b78732471073b44728520b270b",
+    "source_sha256": "7fa62f648014533ce5bd8da1775ddd814cbf208f9af7c748a40bb8b50a8e8912",
+    "packaged_sha256": "7fa62f648014533ce5bd8da1775ddd814cbf208f9af7c748a40bb8b50a8e8912",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/list.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/list.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "7618ee8b864cf54e319792e1a70fd9e77f88d659",
+    "source_sha256": "e735517f308fad5dd77d03b6858c16bdbc937bb9d0754735849fc7799ebe2b59",
+    "packaged_sha256": "e735517f308fad5dd77d03b6858c16bdbc937bb9d0754735849fc7799ebe2b59",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "89a912c086c75f90b9bb40f23002d6edd3ad0905",
+    "source_sha256": "89f24a509ec85bf502724334c2607eeb7a432e1f26afbc9b7291254b8f7971dc",
+    "packaged_sha256": "89f24a509ec85bf502724334c2607eeb7a432e1f26afbc9b7291254b8f7971dc",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "d0a566a7c7b273827ffe58d6446df31109b536d8",
+    "source_sha256": "356ce2ec084883d8fc41d380910f828aee559f140e877629974752ea26a89792",
+    "packaged_sha256": "356ce2ec084883d8fc41d380910f828aee559f140e877629974752ea26a89792",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "eaf443f4a5611d7ccd5c2c907c6766522e993409",
+    "source_sha256": "c697b88e48e9906a19cabef187e5797a5a45009144f9e473262752c86a5d2c50",
+    "packaged_sha256": "c697b88e48e9906a19cabef187e5797a5a45009144f9e473262752c86a5d2c50",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/queue.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/queue.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "b3203b806e0a6af14ccd4a4fc54ba2b7294ee162",
+    "source_sha256": "06a153c1ce111213af32dfc8797bd2e5c7819e264dfa338b4049f058dc1edb11",
+    "packaged_sha256": "06a153c1ce111213af32dfc8797bd2e5c7819e264dfa338b4049f058dc1edb11",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "7ad5d54abbd4bdb0f8acfa53d1bc9c2461db94b2",
+    "source_sha256": "4376714fecad0f72dc4c8b45236591a7e0ffe24dd018382f56e8b0dfc2230b28",
+    "packaged_sha256": "4376714fecad0f72dc4c8b45236591a7e0ffe24dd018382f56e8b0dfc2230b28",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/tasks.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/tasks.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "f6a6a9b42fd4f596a8336a48672d0900571f733d",
+    "source_sha256": "8cb1eabe18f130b2b8980e880847f773fb12a4071c763d26c51624223b32a3a4",
+    "packaged_sha256": "8cb1eabe18f130b2b8980e880847f773fb12a4071c763d26c51624223b32a3a4",
+    "modified": false
+  },
+  {
+    "path": "firmware/Middlewares/Third_Party/FreeRTOS/Source/timers.c",
+    "source_path": "Middlewares/Third_Party/FreeRTOS/Source/timers.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "00200b8f6375c3e9ee46640485c3eb077806da43",
+    "source_sha256": "0d16405e621a2c4b003b5f0324b9713cd4865364133df6f742f482a6b2dbc773",
+    "packaged_sha256": "0d16405e621a2c4b003b5f0324b9713cd4865364133df6f742f482a6b2dbc773",
+    "modified": false
+  },
+  {
+    "path": "firmware/STM32G474CETX_FLASH.ld",
+    "source_path": "STM32G474CETX_FLASH.ld",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "9fabb22f3a401864be47905efbfe51fb7af47197",
+    "source_sha256": "96ef83d5f548bf519c24a9d180edfb636c7a89a68284707466e8b694fc255f7c",
+    "packaged_sha256": "96ef83d5f548bf519c24a9d180edfb636c7a89a68284707466e8b694fc255f7c",
+    "modified": false
+  },
+  {
+    "path": "firmware/STM32G474CETX_RAM.ld",
+    "source_path": "STM32G474CETX_RAM.ld",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "195b665607f91a440a3b7577cb8cbacb9579d277",
+    "source_sha256": "08ea4b5483370ecebb75659145705713db40c3e029b338142c37a789218c999a",
+    "packaged_sha256": "08ea4b5483370ecebb75659145705713db40c3e029b338142c37a789218c999a",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/App/usb_device.c",
+    "source_path": "USB_Device/App/usb_device.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "0866b23a0cfe5a8b786837731e30af288908fbd9",
+    "source_sha256": "f3478652664aa9cabd7cd442a24be56aca1cd6b1b4a8fb38ef96d836c638a564",
+    "packaged_sha256": "f3478652664aa9cabd7cd442a24be56aca1cd6b1b4a8fb38ef96d836c638a564",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/App/usb_device.h",
+    "source_path": "USB_Device/App/usb_device.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "35b5316b6d61ada7b1be1ac7a2c4dc2090e0d353",
+    "source_sha256": "29a8a64b8db7530c3e6ff5932262315806fd963afc07aa0c33c6858bb5e4b8e4",
+    "packaged_sha256": "29a8a64b8db7530c3e6ff5932262315806fd963afc07aa0c33c6858bb5e4b8e4",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/App/usbd_cdc_if.c",
+    "source_path": "USB_Device/App/usbd_cdc_if.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "49a30d6a09c2e1d5e6e8cf7023c9a49bcb5fb202",
+    "source_sha256": "7beff4fbaeb891b02b915d6857cace3b414abcb69c85315028782b795ec63865",
+    "packaged_sha256": "7beff4fbaeb891b02b915d6857cace3b414abcb69c85315028782b795ec63865",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/App/usbd_cdc_if.h",
+    "source_path": "USB_Device/App/usbd_cdc_if.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e118688fc95c577c739112b70b48c0b906b0b5c9",
+    "source_sha256": "7934ad211fb80ec0ac96e03323aa7c7d1b0d4bc25abf881693f84137f0691350",
+    "packaged_sha256": "7934ad211fb80ec0ac96e03323aa7c7d1b0d4bc25abf881693f84137f0691350",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/App/usbd_desc.c",
+    "source_path": "USB_Device/App/usbd_desc.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "74fdb53a84e1251e0e6e18ff6beecb3354b5b80f",
+    "source_sha256": "8e1e15c283390d9bf59dede2389c3dd2a498a3e86f4102c50a6fe47257a533b9",
+    "packaged_sha256": "8e1e15c283390d9bf59dede2389c3dd2a498a3e86f4102c50a6fe47257a533b9",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/App/usbd_desc.h",
+    "source_path": "USB_Device/App/usbd_desc.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "416f1e74c6deedcab636fe633607e12ce182e140",
+    "source_sha256": "f01321e583c65b246dac2d943e6f7f2ba52c48e8b26417c6fcd320a5741ee164",
+    "packaged_sha256": "f01321e583c65b246dac2d943e6f7f2ba52c48e8b26417c6fcd320a5741ee164",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/Target/usbd_conf.c",
+    "source_path": "USB_Device/Target/usbd_conf.c",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "b80300b72b1dc5e72670de5989be86b3ec9e1291",
+    "source_sha256": "6cfce11a8d139e6ea9bff391319eb9d0ff958f0f960d6b1650b2f3cea6ace1ee",
+    "packaged_sha256": "6cfce11a8d139e6ea9bff391319eb9d0ff958f0f960d6b1650b2f3cea6ace1ee",
+    "modified": false
+  },
+  {
+    "path": "firmware/USB_Device/Target/usbd_conf.h",
+    "source_path": "USB_Device/Target/usbd_conf.h",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "53e494f61faa7b9106353a2ae90332e51c56b71f",
+    "source_sha256": "a5ad49ed24ce5e6fd882d44afb51dc8d54e16e6b265367410b782fc114f8906d",
+    "packaged_sha256": "a5ad49ed24ce5e6fd882d44afb51dc8d54e16e6b265367410b782fc114f8906d",
+    "modified": false
+  },
+  {
+    "path": "firmware/flash_omnihand.jlink",
+    "source_path": "flash_omnihand.jlink",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "547d8b90ca34f5d7f644a68403e931ce220d6335",
+    "source_sha256": "dd86728bcfdc449403c8b3fb53eb043448cf4176807dd46eda2cb48af353811e",
+    "packaged_sha256": "dd86728bcfdc449403c8b3fb53eb043448cf4176807dd46eda2cb48af353811e",
+    "modified": false
+  },
+  {
+    "path": "firmware/omnihand.ioc",
+    "source_path": "omnihand.ioc",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "84032dac2c79834ec323ab8a2788ba58d8da69a2",
+    "source_sha256": "bfd477ed534f75ecc4854859f1905226403fc4665db865ab17c83ebc296910c5",
+    "packaged_sha256": "bfd477ed534f75ecc4854859f1905226403fc4665db865ab17c83ebc296910c5",
+    "modified": false
+  },
+  {
+    "path": "tools/omnihand-toolbox/omnihand_debug_tool.py",
+    "source_path": "Other/Omnihand-ToolBox/omnihand_debug_tool.py",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "9f7ca96ddc449b1fb9694fca3a568b9eda04893b",
+    "source_sha256": "6687bbd0ccd1c2739f6f12b88d609e2d2890e07f7a92bc419009c02f0a05b838",
+    "packaged_sha256": "6687bbd0ccd1c2739f6f12b88d609e2d2890e07f7a92bc419009c02f0a05b838",
+    "modified": false
+  },
+  {
+    "path": "tools/omnihand-toolbox/omnihand_toolbox.py",
+    "source_path": "Other/Omnihand-ToolBox/omnihand_toolbox.py",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e1f6b96dc6a6fe16f1b79b95b60de450ba913089",
+    "source_sha256": "f4fa0a4479fe0b9ad2e920db1f9d343fa44f9ab3cf9aa83bf87bf755b2040446",
+    "packaged_sha256": "9f470b06c2f1292bda29f19fa2a453fbab9a6d9f3b83436c5e4f866e2786aaf3",
+    "modified": true,
+    "packaging_change": "Require explicit OTA App BIN selection; remove vendor-image auto-discovery."
+  },
+  {
+    "path": "tools/omnihand-toolbox/protocol.py",
+    "source_path": "Other/Omnihand-ToolBox/protocol.py",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "563073d39f4e300638744030f6c906b443f81c45",
+    "source_sha256": "fa7600703cd7457f672bcc00bab488e81fd711175c7ff5bed7d1a430bdfa3015",
+    "packaged_sha256": "fa7600703cd7457f672bcc00bab488e81fd711175c7ff5bed7d1a430bdfa3015",
+    "modified": false
+  },
+  {
+    "path": "tools/omnihand-toolbox/requirements.txt",
+    "source_path": "Other/Omnihand-ToolBox/requirements.txt",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "7ad05ef634a5ec12665f795feb49a88e6a6c92df",
+    "source_sha256": "6fe60e46e246210e81e09f9d016285bfc884f21801a191e677a485ac867c0c8c",
+    "packaged_sha256": "6fe60e46e246210e81e09f9d016285bfc884f21801a191e677a485ac867c0c8c",
+    "modified": false
+  },
+  {
+    "path": "tools/omnihand-toolbox/serial_client.py",
+    "source_path": "Other/Omnihand-ToolBox/serial_client.py",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "e301aaf73468d2d43f7d0e0381c3faa889159665",
+    "source_sha256": "353845f209b83acec97115ab7c5bfe10087c3abd146741c6eda3864fbf90eed3",
+    "packaged_sha256": "353845f209b83acec97115ab7c5bfe10087c3abd146741c6eda3864fbf90eed3",
+    "modified": false
+  },
+  {
+    "path": "tools/omnihand-toolbox/servo_passthrough_tool.py",
+    "source_path": "Other/Omnihand-ToolBox/servo_passthrough_tool.py",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "8ac724b23397f5e5ea8ca9d3d70b78677c729c8a",
+    "source_sha256": "b054b6e2a56c4588b9debd2a74d6d2cb0730657aebedfce43e72b76c8832fcdb",
+    "packaged_sha256": "b054b6e2a56c4588b9debd2a74d6d2cb0730657aebedfce43e72b76c8832fcdb",
+    "modified": false
+  },
+  {
+    "path": "tools/omnihand-toolbox/servo_registers.py",
+    "source_path": "Other/Omnihand-ToolBox/servo_registers.py",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "143b9026661a5942528609ad1cc531c0d189b962",
+    "source_sha256": "edeab5ec0defc24b1dff429936b98e0eb2c4f34bc69110fdb4e53ceab46417bb",
+    "packaged_sha256": "edeab5ec0defc24b1dff429936b98e0eb2c4f34bc69110fdb4e53ceab46417bb",
+    "modified": false
+  },
+  {
+    "path": "tools/omnihand-toolbox/zlgcan_client.py",
+    "source_path": "Other/Omnihand-ToolBox/zlgcan_client.py",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "9d0e820822923f367ae3fee334286ca659e252dd",
+    "source_sha256": "2889beb7f0fcff95f9bd0c8972c79b681d3d1b7e94f6462a2fb2d3070b737342",
+    "packaged_sha256": "2889beb7f0fcff95f9bd0c8972c79b681d3d1b7e94f6462a2fb2d3070b737342",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/CMakeLists.txt",
+    "source_path": "CMakeLists.txt",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "f019e8c694217bea0b0fcc5b2fd73f87a73363c9",
+    "source_sha256": "28db6e927b77f97fe4c3a249c95e1d536253e9d3219906e654a2dd1afffa747d",
+    "packaged_sha256": "798d6d4ea470326ae1d16362a41d461570ca3b3219078703f511e0d339440553",
+    "modified": true,
+    "packaging_change": "Check pinned SDK file and install license notices."
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/examples/controllers.yaml",
+    "source_path": "examples/controllers.yaml",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "399f8ac605b5fc9f08b6efd1e9dd43b74ce8a3b0",
+    "source_sha256": "5fc0814cc2d43b40ce0be74d293e5419a78c23a5350d8246d8f701ff8166d545",
+    "packaged_sha256": "5fc0814cc2d43b40ce0be74d293e5419a78c23a5350d8246d8f701ff8166d545",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/examples/omnihand.ros2_control.xacro",
+    "source_path": "examples/omnihand.ros2_control.xacro",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "d322748187edf6173a29d050c8d83fcb02d14244",
+    "source_sha256": "4a85a2b56e9e822a3d97d5bf52df8867b60d2aef2acad95f0b390ad1fdc4ba88",
+    "packaged_sha256": "4a85a2b56e9e822a3d97d5bf52df8867b60d2aef2acad95f0b390ad1fdc4ba88",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/include/omnihand_driver_ros2/omnihand_canfd_hardware.hpp",
+    "source_path": "include/omnihand_driver_ros2/omnihand_canfd_hardware.hpp",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "93cc2174f29eb70aad79f5bfa758c765c596cef9",
+    "source_sha256": "862072e114fa5c4bdee7f510ad820ccdf8a8abf890671d135a0937454975ec81",
+    "packaged_sha256": "862072e114fa5c4bdee7f510ad820ccdf8a8abf890671d135a0937454975ec81",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/include/omnihand_driver_ros2/visibility_control.hpp",
+    "source_path": "include/omnihand_driver_ros2/visibility_control.hpp",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "a111fade8238fbd95a2a08b72f5a67485a3ea426",
+    "source_sha256": "1a20de00888ed4acae25181df5562d111c580a3eb2166902a597561e3d7e102a",
+    "packaged_sha256": "1a20de00888ed4acae25181df5562d111c580a3eb2166902a597561e3d7e102a",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/omnihand_driver_ros2.xml",
+    "source_path": "omnihand_driver_ros2.xml",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "df4f6b3f013f5965491873f0f731df02fd860ca8",
+    "source_sha256": "7aa359a3b34dd76bb6dc6d81d8336283d87e6019b9f1bf36918f7c9340f251b4",
+    "packaged_sha256": "7aa359a3b34dd76bb6dc6d81d8336283d87e6019b9f1bf36918f7c9340f251b4",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/package.xml",
+    "source_path": "package.xml",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "3eeff78d051f459c934261ef9939853784ff1e57",
+    "source_sha256": "f9d77d395ac32fbc4ae8a6d8a4b7013a8a34bcbc4af8180cdce91d620bc86397",
+    "packaged_sha256": "29ae35d081ba9ce1e16eb44565cb934e511fca294eaa676c680f6e5837630a14",
+    "modified": true,
+    "packaging_change": "Use public GitHub noreply maintainer address."
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/src/omnihand_canfd_hardware.cpp",
+    "source_path": "src/omnihand_canfd_hardware.cpp",
+    "source_commit": "7f41bebbedf44ec2c36385c723441c5b4d35e972",
+    "source_blob": "9fdac2a55422b2082d2d5fa1ffaa04a04620610f",
+    "source_sha256": "c15e5ed9d5de672becfc124b8915d5e6f4b0e9d9f605fb318f0490150fbdf1f2",
+    "packaged_sha256": "c15e5ed9d5de672becfc124b8915d5e6f4b0e9d9f605fb318f0490150fbdf1f2",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/Omnihand-2025-SDK/LICENSE",
+    "source_path": "LICENSE",
+    "source_commit": "bcbccf446a79e82728e798e36eaa05c2f6911fae",
+    "source_blob": "16333a311253b5e7712f8626d1ca1ef53e3cc7f0",
+    "source_sha256": "244fcf33cea91beab1547dd213ff22be39ea5ec82c4c271179aeafbef31dc91a",
+    "packaged_sha256": "244fcf33cea91beab1547dd213ff22be39ea5ec82c4c271179aeafbef31dc91a",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/Omnihand-2025-SDK/src/kinematics_solver/kinematics_solver.cc",
+    "source_path": "src/kinematics_solver/kinematics_solver.cc",
+    "source_commit": "bcbccf446a79e82728e798e36eaa05c2f6911fae",
+    "source_blob": "55c844114878d4b8d5b388dd5b9e383259d02313",
+    "source_sha256": "eae9ebf3687f30f85f527ef594129d295bd554c0932852f7be990a866fc73eb3",
+    "packaged_sha256": "eae9ebf3687f30f85f527ef594129d295bd554c0932852f7be990a866fc73eb3",
+    "modified": false
+  },
+  {
+    "path": "ros2/omnihand_driver_ros2/Omnihand-2025-SDK/src/kinematics_solver/kinematics_solver.h",
+    "source_path": "src/kinematics_solver/kinematics_solver.h",
+    "source_commit": "bcbccf446a79e82728e798e36eaa05c2f6911fae",
+    "source_blob": "670d08b7587cd508ee22f7d2f5976e16d8bcd834",
+    "source_sha256": "f547f7ba8f53d275f2e41e3a5102a4720eceed6f1e963cfbefd82a43fc3534b1",
+    "packaged_sha256": "f547f7ba8f53d275f2e41e3a5102a4720eceed6f1e963cfbefd82a43fc3534b1",
+    "modified": false
+  },
+  {
+    "path": "artifacts/historical/omnihand_V1.0.6_20260812_154705.bin",
+    "source_path": "Firmware/omnihand_V1.0.6_20260812_154705.bin",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "ef4d6adf35a12572135a75ad66f35453d7cf6f35",
+    "source_sha256": "8f43e4f5b9b092f19f58cfeef876b6d829ace706c00821f3371a9e00132f3e61",
+    "packaged_sha256": "8f43e4f5b9b092f19f58cfeef876b6d829ace706c00821f3371a9e00132f3e61",
+    "modified": false
+  },
+  {
+    "path": "artifacts/historical/omnihand_V1.0.7_20260812_165120.bin",
+    "source_path": "Firmware/omnihand_V1.0.7_20260812_165120.bin",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "1e598ad3a3755ae03aa0e5f3afc7890678050204",
+    "source_sha256": "19ddefb7721cf2fa2189b7332a2dbade8aa8b29102ec975254f759a9c9cfee60",
+    "packaged_sha256": "19ddefb7721cf2fa2189b7332a2dbade8aa8b29102ec975254f759a9c9cfee60",
+    "modified": false
+  },
+  {
+    "path": "artifacts/historical/omnihand_V1.0.8_20260911_010503.bin",
+    "source_path": "Firmware/omnihand_V1.0.8_20260911_010503.bin",
+    "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+    "source_blob": "4da854ce1c16fa73c3e1d3c68c739a2b30889a4b",
+    "source_sha256": "0970e0b529e8a65eee7416a51446ef70550bf05301e257af80d40bc4005d6b69",
+    "packaged_sha256": "0970e0b529e8a65eee7416a51446ef70550bf05301e257af80d40bc4005d6b69",
+    "modified": false
+  }
+]

@@ -1,0 +1,144 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    actuator_state_broadcaster_omnihand:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    forward_command_controller_set_enable_omnihand:
+      type: forward_command_controller/ForwardCommandController
+
+    forward_command_controller_set_disable_omnihand:
+      type: forward_command_controller/ForwardCommandController
+
+    forward_command_controller_reset_fault_omnihand:
+      type: forward_command_controller/ForwardCommandController
+
+    forward_command_controller_set_operation_mode_omnihand:
+      type: forward_command_controller/ForwardCommandController
+
+    forward_command_controller_effort_omnihand:
+      type: forward_command_controller/ForwardCommandController
+
+joint_state_broadcaster:
+  ros__parameters:
+    joints:
+      - thumb_roll_joint
+      - thumb_abad_joint
+      - thumb_mcp_joint
+      - thumb_pip_joint
+      - thumb_dip_joint
+      - index_abad_joint
+      - index_pip_joint
+      - index_dip_joint
+      - middle_pip_joint
+      - middle_dip_joint
+      - ring_abad_joint
+      - ring_pip_joint
+      - ring_dip_joint
+      - pinky_abad_joint
+      - pinky_pip_joint
+      - pinky_dip_joint
+    interfaces:
+      - position
+
+actuator_state_broadcaster_omnihand:
+  ros__parameters:
+    joints:
+      - thumb_roll_joint
+      - thumb_abad_joint
+      - thumb_mcp_joint
+      - index_abad_joint
+      - index_pip_joint
+      - middle_pip_joint
+      - ring_abad_joint
+      - ring_pip_joint
+      - pinky_abad_joint
+      - pinky_pip_joint
+    interfaces:
+      - status_word
+      - operation_mode
+      - error_code
+    map_interface_to_joint_state:
+      position: status_word
+      velocity: operation_mode
+      effort: error_code
+    use_local_topics: true
+
+forward_command_controller_set_enable_omnihand:
+  ros__parameters:
+    joints:
+      - thumb_roll_joint
+      - thumb_abad_joint
+      - thumb_mcp_joint
+      - index_abad_joint
+      - index_pip_joint
+      - middle_pip_joint
+      - ring_abad_joint
+      - ring_pip_joint
+      - pinky_abad_joint
+      - pinky_pip_joint
+    interface_name: set_enable
+
+forward_command_controller_set_disable_omnihand:
+  ros__parameters:
+    joints:
+      - thumb_roll_joint
+      - thumb_abad_joint
+      - thumb_mcp_joint
+      - index_abad_joint
+      - index_pip_joint
+      - middle_pip_joint
+      - ring_abad_joint
+      - ring_pip_joint
+      - pinky_abad_joint
+      - pinky_pip_joint
+    interface_name: set_disable
+
+forward_command_controller_reset_fault_omnihand:
+  ros__parameters:
+    joints:
+      - thumb_roll_joint
+      - thumb_abad_joint
+      - thumb_mcp_joint
+      - index_abad_joint
+      - index_pip_joint
+      - middle_pip_joint
+      - ring_abad_joint
+      - ring_pip_joint
+      - pinky_abad_joint
+      - pinky_pip_joint
+    interface_name: reset_fault
+
+forward_command_controller_set_operation_mode_omnihand:
+  ros__parameters:
+    joints:
+      - thumb_roll_joint
+      - thumb_abad_joint
+      - thumb_mcp_joint
+      - index_abad_joint
+      - index_pip_joint
+      - middle_pip_joint
+      - ring_abad_joint
+      - ring_pip_joint
+      - pinky_abad_joint
+      - pinky_pip_joint
+    interface_name: set_operation_mode
+
+forward_command_controller_effort_omnihand:
+  ros__parameters:
+    joints:
+      - thumb_roll_joint
+      - thumb_abad_joint
+      - thumb_mcp_joint
+      - index_abad_joint
+      - index_pip_joint
+      - middle_pip_joint
+      - ring_abad_joint
+      - ring_pip_joint
+      - pinky_abad_joint
+      - pinky_pip_joint
+    interface_name: effort

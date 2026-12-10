@@ -1,0 +1,30 @@
+{
+  "target": "app",
+  "source_baseline": "5f12bf0004265eac5e9cff883afeeed485658744",
+  "compiler": "arm-none-eabi-gcc.exe (GNU Tools for STM32 10.3-2021.10.20211105-1100) 10.3.1 20210824 (release)",
+  "source_date_epoch": "1789088702",
+  "optimization": "-O0",
+  "float_abi": "hard",
+  "flash_base": "0x8011000",
+  "flash_limit_bytes": 225280,
+  "initial_sp": "0x2001fff0",
+  "reset_vector": "0x8023515",
+  "hardware_tested": false,
+  "artifacts": [
+    {
+      "file": "omnihand_app.elf",
+      "size": 2077836,
+      "sha256": "192de2ca739c9c475f984f3cf76a07143cd97c08f5bbe635590eef6d2f817f8c"
+    },
+    {
+      "file": "omnihand_app.bin",
+      "size": 147816,
+      "sha256": "0970e0b529e8a65eee7416a51446ef70550bf05301e257af80d40bc4005d6b69"
+    },
+    {
+      "file": "omnihand_app.hex",
+      "size": 415847,
+      "sha256": "eda5907bcad1ec889a0d3f872ac42c61acabc54a105047bdb38db4a9404dd826"
+    }
+  ]
+}

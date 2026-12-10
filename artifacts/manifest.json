@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-12-10",
+  "images": [
+    {
+      "path": "historical/omnihand_V1.0.6_20260812_154705.bin",
+      "bytes": 147544,
+      "sha256": "8f43e4f5b9b092f19f58cfeef876b6d829ace706c00821f3371a9e00132f3e61",
+      "kind": "app",
+      "flash_base": "0x08011000",
+      "hardware_tested_this_release": false,
+      "historical_archive": true,
+      "source_commit": null,
+      "initial_sp": "0x2001FFF0",
+      "reset_vector": "0x08023401"
+    },
+    {
+      "path": "historical/omnihand_V1.0.7_20260812_165120.bin",
+      "bytes": 147768,
+      "sha256": "19ddefb7721cf2fa2189b7332a2dbade8aa8b29102ec975254f759a9c9cfee60",
+      "kind": "app",
+      "flash_base": "0x08011000",
+      "hardware_tested_this_release": false,
+      "historical_archive": true,
+      "source_commit": null,
+      "initial_sp": "0x2001FFF0",
+      "reset_vector": "0x080234E5"
+    },
+    {
+      "path": "historical/omnihand_V1.0.8_20260911_010503.bin",
+      "bytes": 147816,
+      "sha256": "0970e0b529e8a65eee7416a51446ef70550bf05301e257af80d40bc4005d6b69",
+      "kind": "app",
+      "flash_base": "0x08011000",
+      "hardware_tested_this_release": false,
+      "historical_archive": true,
+      "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+      "initial_sp": "0x2001FFF0",
+      "reset_vector": "0x08023515"
+    },
+    {
+      "path": "v1.0.8/app/omnihand_app.bin",
+      "bytes": 147816,
+      "sha256": "0970e0b529e8a65eee7416a51446ef70550bf05301e257af80d40bc4005d6b69",
+      "kind": "app",
+      "flash_base": "0x08011000",
+      "hardware_tested_this_release": false,
+      "historical_archive": false,
+      "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+      "initial_sp": "0x2001FFF0",
+      "reset_vector": "0x08023515"
+    },
+    {
+      "path": "v1.0.8/app/omnihand_app.elf",
+      "bytes": 2077836,
+      "sha256": "192de2ca739c9c475f984f3cf76a07143cd97c08f5bbe635590eef6d2f817f8c",
+      "kind": "app",
+      "flash_base": "0x08011000",
+      "hardware_tested_this_release": false,
+      "historical_archive": false,
+      "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744"
+    },
+    {
+      "path": "v1.0.8/app/omnihand_app.hex",
+      "bytes": 415847,
+      "sha256": "eda5907bcad1ec889a0d3f872ac42c61acabc54a105047bdb38db4a9404dd826",
+      "kind": "app",
+      "flash_base": "0x08011000",
+      "hardware_tested_this_release": false,
+      "historical_archive": false,
+      "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+      "first_address": "0x8011000",
+      "last_address": "0x8035167"
+    },
+    {
+      "path": "v1.0.8/bootloader/omnihand_bootloader.bin",
+      "bytes": 26468,
+      "sha256": "e38738f0a7a0f25248092421b958cae15dbf298013065465473a4371abae5d27",
+      "kind": "bootloader",
+      "flash_base": "0x08000000",
+      "hardware_tested_this_release": false,
+      "historical_archive": false,
+      "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+      "initial_sp": "0x20020000",
+      "reset_vector": "0x0800126D"
+    },
+    {
+      "path": "v1.0.8/bootloader/omnihand_bootloader.elf",
+      "bytes": 1762280,
+      "sha256": "4f87f7c91e20a1bad722b19daa7f12a6249d1a20917581ee97265776edb38aae",
+      "kind": "bootloader",
+      "flash_base": "0x08000000",
+      "hardware_tested_this_release": false,
+      "historical_archive": false,
+      "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744"
+    },
+    {
+      "path": "v1.0.8/bootloader/omnihand_bootloader.hex",
+      "bytes": 74541,
+      "sha256": "419ca89c1a94a9a4dbdbbbdb68681582fd2f61775c5eb45acf7973e9e4b62dca",
+      "kind": "bootloader",
+      "flash_base": "0x08000000",
+      "hardware_tested_this_release": false,
+      "historical_archive": false,
+      "source_commit": "5f12bf0004265eac5e9cff883afeeed485658744",
+      "first_address": "0x8000000",
+      "last_address": "0x8006763"
+    }
+  ]
+}
